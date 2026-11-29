@@ -1,5 +1,6 @@
 import { writeFile, mkdir } from 'node:fs/promises';
 import { createPublicKey } from 'node:crypto';
+import { collectExtra } from './youtube-extra-metrics';
 import { CHANNEL_ID, METRICS, encryptBundle, fetchReport, makePlan, type Bundle, type GetJson, type Query } from './youtube-analytics-lib';
 
 async function main(): Promise<void> {
@@ -28,7 +29,7 @@ async function main(): Promise<void> {
       if (!response.ok) {
         // Analytics errors are retained only inside the encrypted bundle, never runner logs.
         let detail = '';
-        if (endpoint === 'https://youtubeanalytics.googleapis.com/v2/reports') {
+        if (endpoint === 'https://youtubeanalytics.googleapis.com/v2/reports' || endpoint.startsWith('https://youtubereporting.googleapis.com/v1/')) {
           try {
             const body = await response.json() as { error?: { message?: string } };
             detail = typeof body.error?.message === 'string' ? body.error.message.replaceAll(accessToken, '[redacted]').slice(0, 500) : '';
@@ -58,7 +59,7 @@ async function main(): Promise<void> {
       'Video metadata is a current catalogue, not a publication count for the requested date range.',
       'The top-videos report is capped at 200 rows. Per-video daily reports separately cover the available uploads catalogue and IDs returned by that ranking.',
       'Subscriber attribution can differ between channel-level and video-level reports.',
-      'Thumbnail impressions/CTR, Shorts feed exposure, and co-view rate still require Studio exports where unavailable through these report definitions.',
+      'Additional reach, end-screen and retention coverage is recorded separately; missing or pending reports are not zero.',
     ],
   };
   for (const item of plan) {
@@ -109,6 +110,19 @@ async function main(): Promise<void> {
     try { bundle.reports.push({ name, query, status: 'ok', data: await fetchReport(get, query) }); }
     catch (error) { bundle.complete = false; bundle.reports.push({ name, query, status: 'error', error: (error as Error).message }); }
   }
+  bundle.extra = await collectExtra(bundle, get, async <T>(endpoint: string, body: Record<string, string>) => {
+    const response = await fetch(endpoint, { method: 'POST', headers: { Authorization: `Bearer ${accessToken}`, 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(30_000), redirect: 'error' });
+    if (!response.ok) throw new Error(`Reporting API job creation returned HTTP ${response.status}.`);
+    return await response.json() as T;
+  }, async (url: string) => {
+    const target = new URL(url);
+    if (target.protocol !== 'https:' || target.hostname !== 'youtubereporting.googleapis.com' || target.username || target.password) throw new Error('Unexpected bulk download host.');
+    const response = await fetch(target, { headers: { Authorization: `Bearer ${accessToken}` }, signal: AbortSignal.timeout(60_000), redirect: 'error' });
+    if (!response.ok) throw new Error(`Bulk download returned HTTP ${response.status}.`);
+    const text = await response.text();
+    if (text.length > 50_000_000) throw new Error('Bulk report exceeds collection limit.');
+    return text;
+  });
   await mkdir('.tmp/youtube-encrypted', { recursive: true });
   await writeFile('.tmp/youtube-encrypted/report.enc.json', JSON.stringify(encryptBundle(bundle, publicKey)));
   console.log(`Encrypted report prepared. Collection status: ${bundle.complete ? 'complete' : 'partial; inspect local manifest'}.`);

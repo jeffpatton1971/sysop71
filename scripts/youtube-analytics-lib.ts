@@ -19,6 +19,7 @@ export interface Bundle {
   collectedAt: string; timezone: string; complete: boolean; reports: CollectedReport[];
   videos: { id: string; title: string; publishedAt: string; duration: string }[];
   notes: string[];
+  extra?: import('./youtube-extra-metrics').ExtraMetrics;
 }
 
 export function validateRange(start: string, end: string): void {

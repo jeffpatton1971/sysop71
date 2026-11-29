@@ -69,6 +69,7 @@ async function main(): Promise<void> {
   const manifest = {
     channelId: bundle.channelId, requestedStart: start, requestedEnd: end, collectedAt: bundle.collectedAt, timezone: bundle.timezone,
     complete: bundle.complete, workflow: run[0], notes: bundle.notes,
+    extra: bundle.extra ? { bulk: bundle.extra.bulk.map(({ files, ...metadata }) => ({ ...metadata, files: files.length })), retention: bundle.extra.retention.map(({ data, ...metadata }) => ({ ...metadata, rows: data?.rows?.length || 0 })) } : undefined,
     reports: bundle.reports.map(report => {
       const dayIndex = report.data?.columnHeaders.findIndex(header => header.name === 'day') ?? -1;
       const dates = dayIndex >= 0 ? [...new Set(report.data?.rows?.map(row => String(row[dayIndex])))].sort() : [];
@@ -78,6 +79,7 @@ async function main(): Promise<void> {
   await writeFile(path.join(outputDir, 'manifest.json'), JSON.stringify(manifest, null, 2));
   console.log(`Reports saved locally: ${outputDir}`);
   console.log(`Status: ${bundle.complete ? 'complete' : 'partial; see manifest.json for failed reports'}`);
+  if (bundle.extra) console.log(`Additional metrics: ${bundle.extra.bulk.map(r => `${r.type}: ${r.status}`).join('; ')}. Retention details are in reports.json.`);
   if (!bundle.complete) process.exitCode = 1;
 }
 main().catch(error => { console.error(error instanceof Error ? error.message : 'Collection failed.'); process.exitCode = 1; });
