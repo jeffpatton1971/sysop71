@@ -1,0 +1,180 @@
+{
+  "kind": "weekly",
+  "start": "2026-09-13",
+  "end": "2026-09-19",
+  "due": "2026-09-20",
+  "generatedAt": "2026-11-29T19:32:59.796Z",
+  "asOf": "2026-11-29",
+  "complete": true,
+  "open": false,
+  "missingDates": [],
+  "metrics": {
+    "views": 3297,
+    "engagedViews": 1593,
+    "estimatedMinutesWatched": 554,
+    "subscribersGained": 8,
+    "subscribersLost": 3
+  },
+  "formats": {
+    "creatorContentTypeUnspecified": {
+      "views": 0,
+      "engagedViews": 0,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 1,
+      "subscribersLost": 3
+    },
+    "shorts": {
+      "views": 3248,
+      "engagedViews": 1571,
+      "estimatedMinutesWatched": 537,
+      "subscribersGained": 6,
+      "subscribersLost": 0
+    },
+    "videoOnDemand": {
+      "views": 49,
+      "engagedViews": 22,
+      "estimatedMinutesWatched": 15,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    }
+  },
+  "previous": {
+    "start": "2026-09-06",
+    "end": "2026-09-12",
+    "complete": true,
+    "days": 7,
+    "metrics": {
+      "views": 4520,
+      "engagedViews": 2115,
+      "estimatedMinutesWatched": 749,
+      "subscribersGained": 9,
+      "subscribersLost": 0
+    },
+    "formats": {
+      "shorts": {
+        "views": 4466,
+        "engagedViews": 2073,
+        "estimatedMinutesWatched": 695,
+        "subscribersGained": 9,
+        "subscribersLost": 0
+      },
+      "videoOnDemand": {
+        "views": 52,
+        "engagedViews": 40,
+        "estimatedMinutesWatched": 50,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "liveStream": {
+        "views": 2,
+        "engagedViews": 2,
+        "estimatedMinutesWatched": 1,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      }
+    }
+  },
+  "daily": [
+    {
+      "day": "2026-09-13",
+      "views": 693,
+      "engagedViews": 321,
+      "estimatedMinutesWatched": 113,
+      "subscribersGained": 2,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-09-14",
+      "views": 580,
+      "engagedViews": 266,
+      "estimatedMinutesWatched": 95,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-15",
+      "views": 116,
+      "engagedViews": 38,
+      "estimatedMinutesWatched": 10,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-16",
+      "views": 17,
+      "engagedViews": 7,
+      "estimatedMinutesWatched": 2,
+      "subscribersGained": 1,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-09-17",
+      "views": 7,
+      "engagedViews": 6,
+      "estimatedMinutesWatched": 4,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-18",
+      "views": 715,
+      "engagedViews": 279,
+      "estimatedMinutesWatched": 79,
+      "subscribersGained": 2,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-19",
+      "views": 1169,
+      "engagedViews": 676,
+      "estimatedMinutesWatched": 251,
+      "subscribersGained": 2,
+      "subscribersLost": 1
+    }
+  ],
+  "extra": {
+    "bulk": [
+      {
+        "type": "channel_reach_basic_a1",
+        "status": "error",
+        "availableDays": 0,
+        "missingDates": [
+          "2026-09-13",
+          "2026-09-14",
+          "2026-09-15",
+          "2026-09-16",
+          "2026-09-17",
+          "2026-09-18",
+          "2026-09-19"
+        ],
+        "impressions": null,
+        "clickRate": null,
+        "thumbnailCtrAsReturned": null
+      },
+      {
+        "type": "channel_end_screens_a2",
+        "status": "error",
+        "availableDays": 0,
+        "missingDates": [
+          "2026-09-13",
+          "2026-09-14",
+          "2026-09-15",
+          "2026-09-16",
+          "2026-09-17",
+          "2026-09-18",
+          "2026-09-19"
+        ],
+        "impressions": null,
+        "clickRate": null,
+        "thumbnailCtrAsReturned": null
+      }
+    ],
+    "retention": [],
+    "notes": [
+      "Bulk reach and end-screen reports are generated asynchronously; pending or unavailable is not zero.",
+      "A new Reporting API job normally supplies only about 30 days of prior history. September cannot be assumed recoverable through a newly created job.",
+      "Retention samples cover the ten most-engaged full-length videos in the final seven requested days. Curves are not averaged across videos or time windows.",
+      "CTR values are preserved exactly as reported. Aggregate CTR must be weighted by impressions, never averaged across rows."
+    ]
+  }
+}

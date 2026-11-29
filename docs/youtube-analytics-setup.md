@@ -136,7 +136,8 @@ npm run youtube:collect -- --start 2026-09-01 --end 2026-11-20
 Until this draft is merged, the default workflow branch is
 `codex/youtube-local-analytics`. After merge, pass `--ref main`. Choose a window
 of 1–90 days. Reports are saved in a unique folder under `.tmp/youtube-reports/`,
-which is excluded from Git and the website build. No schedule is enabled.
+which is excluded from Git and the website build. The chat schedules described
+below invoke collection; no GitHub cron is enabled.
 
 Because the repository is public, the runner encrypts the report bundle with a
 new RSA-3072 public key supplied by the local command and AES-256-GCM. Only the
@@ -183,12 +184,44 @@ directory (which may still follow the owner's existing OneDrive synchronization)
 - Preserve Google's metric definitions across the November 16 reporting change.
   Do not use watch time divided by public views as a replacement for average view
   duration. A device breakdown does not provide a co-view correction by itself.
-- Impressions/CTR, Shorts feed exposure, and co-view rate still require Studio
-  exports when unsupported by these Analytics API report definitions.
+- Retention uses the Analytics API. Thumbnail impressions/CTR and end-screen
+  impressions/clicks use the Reporting API described below. Shorts feed exposure
+  and co-view rate are not supplied by these implemented reports; do not infer
+  them from views or device categories.
 - Reports describe aggregate viewing. They do not identify individual viewers or
   establish conversion from a specific Short into its companion full episode.
 
-## Validation
+## Additional metrics through the API
+
+Enable **YouTube Reporting API** in the existing Google Cloud project alongside
+Analytics and Data API v3. The existing `yt-analytics.readonly` scope authorizes
+Reporting API jobs; no broader permission or new token is required for this step.
+The collector discovers supported report types and reuses unexpired jobs, or
+creates one daily job for each of `channel_reach_basic_a1` (thumbnail impressions
+and CTR) and `channel_end_screens_a2` (end-screen impressions and clicks).
+Creating reporting jobs does not change videos or channel content.
+
+Google generates initial files asynchronously, normally within 48 hours.
+New jobs provide approximately 30 days of prior history, not an unrestricted
+September backfill. Later collections download available files; the private
+archive retains them and replaces revised reporting intervals without adding
+revisions twice. Missing days remain explicit. CTR is weighted by impressions
+and retained in Google's native units until the live response scale is verified.
+
+Retention requests cover the ten most-engaged full-length videos in the final
+seven requested days. Each video gets its own audience-watch-ratio and relative
+retention curve. Empty curves remain empty. These are selected-video samples,
+not channel-wide or full-month retention. Curves with different date windows
+are not averaged together.
+
+Supplementary results are stored under `extra` in `reports.json`. Their errors
+and pending states appear in the manifest and saved summaries. They do not
+invalidate an otherwise successful core collection: inspect their own coverage
+before making recommendations. An API-disabled error needs one-time project
+setup, not recurring manual exports. On November 29, the live collector returned
+retention for three videos; bulk reach/end-screen access was blocked because the
+Reporting API was disabled. Bulk downloads remain unverified until that setting
+is enabled and Google generates files.
 
 ### Weekly and monthly history
 
@@ -218,7 +251,7 @@ the archive. Sources preserve older dates beyond that moving collection window.
   reporting day is present. Later collections replace overlapping daily records
   with newer observations and rebuild affected reports without double counting.
 - Historical reports are reconstructed using data available now, not represented
-  as snapshots captured on their original scheduled dates. The JSON retains
+  as snapshots captured on their original scheduled dates. The private JSON retains
   per-day collection timestamps and source request IDs.
 - Watch time is explicitly the sum of daily integer-minute API rows and can
   differ from an independent aggregate query. Format comparisons remain separate;
@@ -230,6 +263,28 @@ the archive. Sources preserve older dates beyond that moving collection window.
 The initial November 22 backfill creates 12 weekly reports and two monthly
 reports (September and October). The November 15–21 week is provisional in the
 initial source collection because November 20–21 have not been returned.
+
+### Store readable reports in the site repository
+
+The owner authorized the readable archive to be public in this repository:
+
+```powershell
+npm run youtube:export
+```
+
+This exports weekly/monthly HTML, selected summary JSON, charts, and saved
+`*-feedback.html` analysis into `reports/youtube/`, with an index and README.
+Raw source bundles, download URLs, credentials, and local source identifiers
+remain outside Git. HTML with local machine paths or credential-like fields
+is rejected. Save the scheduled chat's analysis as dated feedback HTML in the
+private archive before exporting so the growth recommendations accompany the
+numbers. Review the report changes before committing them to the reporting PR.
+
+The schedules remain Sunday at midnight and the first of each month at midnight,
+America/Chicago. They collect available extra metrics, report missing coverage,
+and update the readable archive. This directory is not automatically served by
+the website: website routing or deployment is a separate change. PR #6 remains
+a draft until reviewed; the collector can run from its branch meanwhile.
 
 ### Checks
 
@@ -254,3 +309,6 @@ boundaries without duplicate days.
 - [Google authorization for YouTube APIs](https://developers.google.com/youtube/reporting/guides/authorization)
 - [Analytics queries and read-only scopes](https://developers.google.com/youtube/analytics/reference/reports/query)
 - [Google refresh-token expiration](https://developers.google.com/identity/protocols/oauth2#expiration)
+- [Reporting API channel report types](https://developers.google.com/youtube/reporting/v1/reports/channel_reports)
+- [Reporting API generation and historical coverage](https://developers.google.com/youtube/reporting/v1/reports)
+- [Analytics audience retention reports](https://developers.google.com/youtube/analytics/channel_reports#retention)

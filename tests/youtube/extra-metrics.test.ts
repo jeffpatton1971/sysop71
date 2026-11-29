@@ -2,7 +2,15 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { collectExtra, latestFiles, parseBulkCsv } from '../../scripts/youtube-extra-metrics';
 import { CHANNEL_ID, type Bundle, type GetJson } from '../../scripts/youtube-analytics-lib';
+import { extraSummary } from '../../scripts/youtube-extra-summary';
+import { publicSummary, validatePublicHtml } from '../../scripts/export-youtube-reports';
+import { buildHistory, type DayRecord } from '../../scripts/youtube-report-history';
 const bundle = (): Bundle => ({ version: 1, channelId: CHANNEL_ID, requestId: 'a'.repeat(32), startDate: '2026-09-01', endDate: '2026-11-28', collectedAt: '2026-11-29T00:00:00Z', timezone: 'America/Los_Angeles', complete: true, reports: [], videos: [], notes: [] });
+test('public HTML permits HTTPS citations but rejects local paths and credential fields', () => {
+  validatePublicHtml('<a href="https://developers.google.com/youtube">Source</a>');
+  assert.throws(() => validatePublicHtml('<a href="C:/private/report.json">Source</a>'));
+  assert.throws(() => validatePublicHtml('access_token=secret'));
+});
 test('bulk CSV preserves identifiers, quoted cells and unknowns while parsing metrics', () => {
   const r = parseBulkCsv('date,video_id,video_thumbnail_impressions,video_thumbnail_impressions_ctr\r\n20261122,"ab,""cd",20,0.05\r\n20261123,,0,\r\n');
   assert.deepEqual(r.rows, [['20261122', 'ab,"cd', 20, 0.05], ['20261123', '', 0, '']]);
@@ -25,10 +33,42 @@ test('a missing report type does not create a job or manufacture zero metrics', 
   const extra = await collectExtra(bundle(), get, async <T>() => { throw new Error('Unexpected job creation'); }, async () => '');
   assert.deepEqual(extra.bulk.map(m => m.status), ['unavailable', 'unavailable']);
 });
+test('new jobs are created once per supported type and reject another channel in downloaded files', async () => {
+  const created: string[] = [];
+  const get: GetJson = async <T>(endpoint: string) => (endpoint.endsWith('reportTypes')
+    ? { reportTypes: [{ id: 'channel_reach_basic_a1' }, { id: 'channel_end_screens_a2' }] }
+    : endpoint.endsWith('/jobs') ? { jobs: [] }
+    : { reports: [{ id: 'file', startTime: '2026-11-22T08:00:00Z', endTime: '2026-11-23T08:00:00Z', createTime: '2026-11-24T00:00:00Z', downloadUrl: 'https://youtubereporting.googleapis.com/download' }] }) as T;
+  const extra = await collectExtra(bundle(), get, async <T>(_endpoint: string, body: Record<string, string>) => {
+    created.push(body.reportTypeId); return { id: body.reportTypeId } as T;
+  }, async () => 'date,channel_id,video_thumbnail_impressions\n20261122,another-channel,12\n');
+  assert.deepEqual(created, ['channel_reach_basic_a1', 'channel_end_screens_a2']);
+  assert.ok(extra.bulk.every(m => m.status === 'error' && m.error === 'Bulk report channel mismatch.' && m.files.length === 0));
+});
 test('disabled Reporting API retains a useful failure without discarding core analytics', async () => {
   const b = bundle();
   const get: GetJson = async () => { throw new Error('HTTP 403: API disabled'); };
   const extra = await collectExtra(b, get, async <T>() => ({} as T), async () => '');
   assert.equal(b.complete, true);
   assert.ok(extra.bulk.every(m => m.status === 'error' && m.error?.includes('403')));
+});
+
+test('reach summaries replace revisions, retain missing days and weight native CTR values', () => {
+  const b = bundle();
+  const data = parseBulkCsv(`date,channel_id,video_id,video_thumbnail_impressions,video_thumbnail_impressions_ctr\n20261122,${CHANNEL_ID},v1,100,0.1\n20261122,${CHANNEL_ID},v2,900,0.02\n`);
+  b.extra = { notes: [], retention: [], bulk: [{ type: 'channel_reach_basic_a1', status: 'ok', files: [{ id: 'a', startTime: '2026-11-22T08:00:00Z', endTime: '2026-11-23T08:00:00Z', createTime: '2026-11-24T00:00:00Z', data }] }] };
+  const result = extraSummary([b, b], '2026-11-22', '2026-11-23').bulk[0];
+  assert.equal(result.impressions, 1000);
+  assert.equal(result.thumbnailCtrAsReturned, 0.028);
+  assert.deepEqual(result.missingDates, ['2026-11-23']);
+  assert.equal(result.status, 'partial');
+});
+
+test('public report export omits raw daily records, source identifiers and arbitrary channel fields', () => {
+  const day: DayRecord = { day: '2026-09-01', source: 'private-request', collectedAt: 'now', channel: { views: 2, access_token: 'do-not-copy' }, formats: [], videos: [], traffic: [], devices: [] };
+  const p = buildHistory([day], '2026-09-06').weekly[0];
+  const exported = JSON.stringify(publicSummary({ ...p, generatedAt: 'now', asOf: '2026-09-06' }));
+  assert.ok(!exported.includes('private-request'));
+  assert.ok(!exported.includes('access_token'));
+  assert.ok(!exported.includes('do-not-copy'));
 });
