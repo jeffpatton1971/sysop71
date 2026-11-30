@@ -168,7 +168,10 @@ before treating a partial bundle as complete.
 
 Do not close the local command while it waits. If it is interrupted, its in-memory
 private key is lost and the encrypted artifact cannot be recovered; run a fresh
-collection. No API metrics are printed in public workflow logs. Ordinary local
+collection. The helper polls the workflow state, tolerating up to four consecutive
+temporary status-read failures while retaining the key. It stops on a failed run,
+five consecutive status-read failures, or the 25-minute deadline.
+No API metrics are printed in public workflow logs. Ordinary local
 JSON/CSV files contain private channel analytics and stay in the local ignored
 directory (which may still follow the owner's existing OneDrive synchronization).
 

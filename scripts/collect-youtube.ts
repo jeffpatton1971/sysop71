@@ -3,6 +3,7 @@ import { spawn } from 'node:child_process';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { parseArgs } from 'node:util';
 import path from 'node:path';
+import { waitForCollection, type RunState } from './youtube-workflow-wait';
 import { decryptBundle, validateRange, reportCsv, type Envelope, type Report } from './youtube-analytics-lib';
 
 const repo = 'jeffpatton1971/sysop71';
@@ -44,7 +45,7 @@ async function main(): Promise<void> {
   const run = dispatch.match(/https:\/\/github\.com\/jeffpatton1971\/sysop71\/actions\/runs\/(\d+)/);
   if (!run) throw new Error('GitHub did not return a run URL. Check Actions; rerun collection if needed.');
   console.log(`Collecting reports: ${run[0]}`);
-  await gh(['run', 'watch', run[1], '--repo', repo, '--exit-status', '--interval', '10'], undefined, 25 * 60_000);
+  await waitForCollection(async () => JSON.parse(await gh(['run', 'view', run[1], '--repo', repo, '--json', 'status,conclusion'])) as RunState);
   await gh(['run', 'download', run[1], '--repo', repo, '--name', `youtube-${requestId}`, '--dir', outputDir]);
   const encrypted = JSON.parse(await readFile(path.join(outputDir, 'report.enc.json'), 'utf8')) as Envelope;
   const bundle = decryptBundle(encrypted, privateKey, requestId);

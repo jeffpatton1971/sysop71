@@ -1,8 +1,8 @@
 import { CHANNEL_ID, fetchReport, type Bundle, type GetJson, type Report } from './youtube-analytics-lib';
 export interface BulkFile { id: string; startTime: string; endTime: string; createTime: string; data: Report }
-export interface BulkMetric { type: string; status: 'ok' | 'pending' | 'unavailable' | 'error'; jobId?: string; error?: string; files: BulkFile[] }
+export interface BulkMetric { type: string; reportTypeId?: string; status: 'ok' | 'pending' | 'unavailable' | 'error'; jobId?: string; error?: string; files: BulkFile[] }
 export interface RetentionMetric { video: string; startDate: string; endDate: string; status: 'ok' | 'empty' | 'error'; data?: Report; error?: string }
-export interface ExtraMetrics { bulk: BulkMetric[]; retention: RetentionMetric[]; notes: string[] }
+export interface ExtraMetrics { bulk: BulkMetric[]; retention: RetentionMetric[]; notes: string[]; reportTypes?: { id: string; deprecateTime?: string }[] }
 export type PostJson = <T>(endpoint: string, body: Record<string, string>) => Promise<T>;
 export type Download = (url: string) => Promise<string>;
 const API = 'https://youtubereporting.googleapis.com/v1';
@@ -60,13 +60,19 @@ export async function collectExtra(bundle: Bundle, get: GetJson, post: PostJson,
   ] };
   try {
     const types = await list<{ id: string; deprecateTime?: string }>(get, `${API}/reportTypes`, 'reportTypes');
+    result.reportTypes = types.map(({ id, deprecateTime }) => ({ id, deprecateTime }));
     const jobs = await list<{ id: string; reportTypeId: string; expireTime?: string }>(get, `${API}/jobs`, 'jobs');
     for (const type of TYPES) {
       const metric: BulkMetric = { type, status: 'pending', files: [] }; result.bulk.push(metric);
       try {
-        if (!types.some(t => t.id === type && !t.deprecateTime)) { metric.status = 'unavailable'; continue; }
-        let job = jobs.find(j => j.reportTypeId === type && (!j.expireTime || Date.parse(j.expireTime) > Date.now()));
-        if (!job) job = await post(`${API}/jobs`, { reportTypeId: type, name: `Sysop71 growth ${type}` });
+        // Both end-screen versions are documented; only select one actually offered
+        // by this channel's catalogue. Keep the family key stable for archive merging.
+        const candidates = type === 'channel_end_screens_a2' ? [type, 'channel_end_screens_a1'] : [type];
+        const reportTypeId = candidates.find(id => types.some(t => t.id === id && !t.deprecateTime));
+        if (!reportTypeId) { metric.status = 'unavailable'; continue; }
+        metric.reportTypeId = reportTypeId;
+        let job = jobs.find(j => j.reportTypeId === reportTypeId && (!j.expireTime || Date.parse(j.expireTime) > Date.now()));
+        if (!job) job = await post(`${API}/jobs`, { reportTypeId, name: `Sysop71 growth ${reportTypeId}` });
         if (!job?.id) throw new Error('Reporting job did not return an ID.');
         metric.jobId = job.id;
         const files = await list<{ id: string; startTime: string; endTime: string; createTime: string; downloadUrl: string }>(get, `${API}/jobs/${encodeURIComponent(job.id)}/reports`, 'reports');

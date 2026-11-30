@@ -33,6 +33,17 @@ test('a missing report type does not create a job or manufacture zero metrics', 
   const extra = await collectExtra(bundle(), get, async <T>() => { throw new Error('Unexpected job creation'); }, async () => '');
   assert.deepEqual(extra.bulk.map(m => m.status), ['unavailable', 'unavailable']);
 });
+test('end screens select the documented version actually offered to the channel', async () => {
+  const created: string[] = [];
+  const get: GetJson = async <T>(endpoint: string) => (endpoint.endsWith('reportTypes') ? { reportTypes: [{ id: 'channel_end_screens_a1' }] } : {}) as T;
+  const extra = await collectExtra(bundle(), get, async <T>(_endpoint: string, body: Record<string, string>) => {
+    created.push(body.reportTypeId); return { id: 'end-job' } as T;
+  }, async () => '');
+  assert.deepEqual(created, ['channel_end_screens_a1']);
+  assert.equal(extra.bulk[1].type, 'channel_end_screens_a2');
+  assert.equal(extra.bulk[1].reportTypeId, 'channel_end_screens_a1');
+  assert.equal(extra.bulk[1].status, 'pending');
+});
 test('new jobs are created once per supported type and reject another channel in downloaded files', async () => {
   const created: string[] = [];
   const get: GetJson = async <T>(endpoint: string) => (endpoint.endsWith('reportTypes')
