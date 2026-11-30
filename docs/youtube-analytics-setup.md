@@ -247,7 +247,7 @@ npm run youtube:reports -- --as-of 2026-11-22
 ```
 
 The default archive is `../youtube-report-archive`, outside this public repository.
-It contains an HTML index, readable reports with daily charts, report JSON, and
+It contains a Markdown index, readable Markdown reports with PNG charts, report JSON, and
 durable copies of the source bundles. Use `--archive <path>` to choose another
 private location. The default as-of date uses America/Chicago.
 
@@ -287,19 +287,25 @@ The owner authorized the readable archive to be public in this repository:
 npm run youtube:export
 ```
 
-This exports weekly/monthly HTML, selected summary JSON, charts, and saved
-`*-feedback.html` analysis into `reports/youtube/`, with an index and README.
+This exports weekly/monthly Markdown, selected summary JSON, PNG charts, and saved
+`*-feedback.md` analysis into `reports/youtube/`, with a linked README index.
 Raw source bundles, download URLs, credentials, and local source identifiers
-remain outside Git. HTML with local machine paths or credential-like fields
-is rejected. Save the scheduled chat's analysis as dated feedback HTML in the
+remain outside Git. Markdown with local machine paths or credential-like fields
+is rejected. Save the scheduled chat's analysis as dated feedback Markdown in the
 private archive before exporting so the growth recommendations accompany the
 numbers. Review the report changes before committing them to the reporting PR.
+Each report's HTML predecessor is removed from the repository export only after
+its Markdown replacement is saved. Older private HTML snapshots are not exported.
 
 The schedules remain Sunday at midnight and the first of each month at midnight,
 America/Chicago. They collect available extra metrics, report missing coverage,
-and update the readable archive. This directory is not automatically served by
-the website: website routing or deployment is a separate change. PR #6 remains
-subject to review; the collector can run from its branch before merge.
+and update the readable archive. Reports are intended for direct GitHub review,
+not the live website. Keep them outside `public`, `src`, `_posts`, and deployment
+packages; do not add website routes or navigation to them. The repository remains
+public by the owner's choice, so repository access itself does not hide these stats.
+
+Monthly AI analysis that opens GitHub recommendation issues is a future option.
+No automatic issue creation is enabled by this change.
 
 ### Checks
 
