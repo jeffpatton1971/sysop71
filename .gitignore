@@ -7,4 +7,6 @@ dist/
 public/content/
 test-results/
 playwright-report/
+reports/youtube/sources/
+reports/youtube/**/*.enc.json
 ~*.xls*

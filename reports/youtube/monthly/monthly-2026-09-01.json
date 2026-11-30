@@ -1,0 +1,464 @@
+{
+  "kind": "monthly",
+  "start": "2026-09-01",
+  "end": "2026-09-30",
+  "due": "2026-10-01",
+  "generatedAt": "2026-11-30T14:49:22.607Z",
+  "asOf": "2026-11-30",
+  "complete": true,
+  "open": false,
+  "missingDates": [],
+  "metrics": {
+    "views": 20623,
+    "engagedViews": 8970,
+    "estimatedMinutesWatched": 3082,
+    "subscribersGained": 43,
+    "subscribersLost": 9
+  },
+  "formats": {
+    "shorts": {
+      "views": 20446,
+      "engagedViews": 8860,
+      "estimatedMinutesWatched": 2963,
+      "subscribersGained": 37,
+      "subscribersLost": 2
+    },
+    "videoOnDemand": {
+      "views": 174,
+      "engagedViews": 107,
+      "estimatedMinutesWatched": 108,
+      "subscribersGained": 4,
+      "subscribersLost": 0
+    },
+    "creatorContentTypeUnspecified": {
+      "views": 0,
+      "engagedViews": 0,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 2,
+      "subscribersLost": 7
+    },
+    "liveStream": {
+      "views": 3,
+      "engagedViews": 3,
+      "estimatedMinutesWatched": 1,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    }
+  },
+  "previous": {
+    "start": "2026-08-01",
+    "end": "2026-08-31",
+    "complete": false,
+    "days": 0,
+    "metrics": {
+      "views": 0,
+      "engagedViews": 0,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    "formats": {}
+  },
+  "weeklySegments": [
+    {
+      "start": "2026-09-01",
+      "end": "2026-09-05",
+      "report": "weekly-2026-09-01",
+      "metrics": {
+        "views": 3759,
+        "engagedViews": 1975,
+        "estimatedMinutesWatched": 762,
+        "subscribersGained": 6,
+        "subscribersLost": 2
+      },
+      "observedDays": 5
+    },
+    {
+      "start": "2026-09-06",
+      "end": "2026-09-12",
+      "report": "weekly-2026-09-06",
+      "metrics": {
+        "views": 4520,
+        "engagedViews": 2115,
+        "estimatedMinutesWatched": 749,
+        "subscribersGained": 9,
+        "subscribersLost": 0
+      },
+      "observedDays": 7
+    },
+    {
+      "start": "2026-09-13",
+      "end": "2026-09-19",
+      "report": "weekly-2026-09-13",
+      "metrics": {
+        "views": 3297,
+        "engagedViews": 1593,
+        "estimatedMinutesWatched": 554,
+        "subscribersGained": 8,
+        "subscribersLost": 3
+      },
+      "observedDays": 7
+    },
+    {
+      "start": "2026-09-20",
+      "end": "2026-09-26",
+      "report": "weekly-2026-09-20",
+      "metrics": {
+        "views": 7931,
+        "engagedViews": 3023,
+        "estimatedMinutesWatched": 923,
+        "subscribersGained": 17,
+        "subscribersLost": 3
+      },
+      "observedDays": 7
+    },
+    {
+      "start": "2026-09-27",
+      "end": "2026-09-30",
+      "report": "weekly-2026-09-27",
+      "metrics": {
+        "views": 1116,
+        "engagedViews": 264,
+        "estimatedMinutesWatched": 94,
+        "subscribersGained": 3,
+        "subscribersLost": 1
+      },
+      "observedDays": 4
+    }
+  ],
+  "daily": [
+    {
+      "day": "2026-09-01",
+      "views": 1051,
+      "engagedViews": 520,
+      "estimatedMinutesWatched": 274,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-02",
+      "views": 605,
+      "engagedViews": 307,
+      "estimatedMinutesWatched": 94,
+      "subscribersGained": 4,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-03",
+      "views": 286,
+      "engagedViews": 131,
+      "estimatedMinutesWatched": 40,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-04",
+      "views": 1016,
+      "engagedViews": 605,
+      "estimatedMinutesWatched": 193,
+      "subscribersGained": 1,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-09-05",
+      "views": 801,
+      "engagedViews": 412,
+      "estimatedMinutesWatched": 161,
+      "subscribersGained": 0,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-09-06",
+      "views": 653,
+      "engagedViews": 287,
+      "estimatedMinutesWatched": 109,
+      "subscribersGained": 2,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-07",
+      "views": 457,
+      "engagedViews": 164,
+      "estimatedMinutesWatched": 58,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-08",
+      "views": 516,
+      "engagedViews": 261,
+      "estimatedMinutesWatched": 110,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-09",
+      "views": 498,
+      "engagedViews": 248,
+      "estimatedMinutesWatched": 87,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-10",
+      "views": 298,
+      "engagedViews": 157,
+      "estimatedMinutesWatched": 40,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-11",
+      "views": 1034,
+      "engagedViews": 445,
+      "estimatedMinutesWatched": 155,
+      "subscribersGained": 3,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-12",
+      "views": 1064,
+      "engagedViews": 553,
+      "estimatedMinutesWatched": 190,
+      "subscribersGained": 3,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-13",
+      "views": 693,
+      "engagedViews": 321,
+      "estimatedMinutesWatched": 113,
+      "subscribersGained": 2,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-09-14",
+      "views": 580,
+      "engagedViews": 266,
+      "estimatedMinutesWatched": 95,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-15",
+      "views": 116,
+      "engagedViews": 38,
+      "estimatedMinutesWatched": 10,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-16",
+      "views": 17,
+      "engagedViews": 7,
+      "estimatedMinutesWatched": 2,
+      "subscribersGained": 1,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-09-17",
+      "views": 7,
+      "engagedViews": 6,
+      "estimatedMinutesWatched": 4,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-18",
+      "views": 715,
+      "engagedViews": 279,
+      "estimatedMinutesWatched": 79,
+      "subscribersGained": 2,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-19",
+      "views": 1169,
+      "engagedViews": 676,
+      "estimatedMinutesWatched": 251,
+      "subscribersGained": 2,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-09-20",
+      "views": 1147,
+      "engagedViews": 522,
+      "estimatedMinutesWatched": 162,
+      "subscribersGained": 3,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-21",
+      "views": 1548,
+      "engagedViews": 652,
+      "estimatedMinutesWatched": 221,
+      "subscribersGained": 3,
+      "subscribersLost": 2
+    },
+    {
+      "day": "2026-09-22",
+      "views": 703,
+      "engagedViews": 247,
+      "estimatedMinutesWatched": 78,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-23",
+      "views": 1412,
+      "engagedViews": 522,
+      "estimatedMinutesWatched": 123,
+      "subscribersGained": 4,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-24",
+      "views": 1295,
+      "engagedViews": 435,
+      "estimatedMinutesWatched": 154,
+      "subscribersGained": 2,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-25",
+      "views": 560,
+      "engagedViews": 211,
+      "estimatedMinutesWatched": 57,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-26",
+      "views": 1266,
+      "engagedViews": 434,
+      "estimatedMinutesWatched": 128,
+      "subscribersGained": 3,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-09-27",
+      "views": 406,
+      "engagedViews": 97,
+      "estimatedMinutesWatched": 28,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-28",
+      "views": 473,
+      "engagedViews": 115,
+      "estimatedMinutesWatched": 35,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-09-29",
+      "views": 200,
+      "engagedViews": 35,
+      "estimatedMinutesWatched": 17,
+      "subscribersGained": 1,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-09-30",
+      "views": 37,
+      "engagedViews": 17,
+      "estimatedMinutesWatched": 14,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    }
+  ],
+  "extra": {
+    "bulk": [
+      {
+        "type": "channel_reach_basic_a1",
+        "reportTypeId": "channel_reach_basic_a1",
+        "status": "pending",
+        "availableDays": 0,
+        "missingDates": [
+          "2026-09-01",
+          "2026-09-02",
+          "2026-09-03",
+          "2026-09-04",
+          "2026-09-05",
+          "2026-09-06",
+          "2026-09-07",
+          "2026-09-08",
+          "2026-09-09",
+          "2026-09-10",
+          "2026-09-11",
+          "2026-09-12",
+          "2026-09-13",
+          "2026-09-14",
+          "2026-09-15",
+          "2026-09-16",
+          "2026-09-17",
+          "2026-09-18",
+          "2026-09-19",
+          "2026-09-20",
+          "2026-09-21",
+          "2026-09-22",
+          "2026-09-23",
+          "2026-09-24",
+          "2026-09-25",
+          "2026-09-26",
+          "2026-09-27",
+          "2026-09-28",
+          "2026-09-29",
+          "2026-09-30"
+        ],
+        "impressions": null,
+        "clickRate": null,
+        "thumbnailCtrAsReturned": null
+      },
+      {
+        "type": "channel_end_screens_a2",
+        "reportTypeId": "channel_end_screens_a1",
+        "status": "pending",
+        "availableDays": 0,
+        "missingDates": [
+          "2026-09-01",
+          "2026-09-02",
+          "2026-09-03",
+          "2026-09-04",
+          "2026-09-05",
+          "2026-09-06",
+          "2026-09-07",
+          "2026-09-08",
+          "2026-09-09",
+          "2026-09-10",
+          "2026-09-11",
+          "2026-09-12",
+          "2026-09-13",
+          "2026-09-14",
+          "2026-09-15",
+          "2026-09-16",
+          "2026-09-17",
+          "2026-09-18",
+          "2026-09-19",
+          "2026-09-20",
+          "2026-09-21",
+          "2026-09-22",
+          "2026-09-23",
+          "2026-09-24",
+          "2026-09-25",
+          "2026-09-26",
+          "2026-09-27",
+          "2026-09-28",
+          "2026-09-29",
+          "2026-09-30"
+        ],
+        "impressions": null,
+        "clickRate": null,
+        "thumbnailCtrAsReturned": null
+      }
+    ],
+    "retention": [],
+    "notes": [
+      "Bulk reach and end-screen reports are generated asynchronously; pending or unavailable is not zero.",
+      "A new Reporting API job normally supplies only about 30 days of prior history. September cannot be assumed recoverable through a newly created job.",
+      "Retention samples cover the ten most-engaged full-length videos in the final seven requested days. Curves are not averaged across videos or time windows.",
+      "CTR values are preserved exactly as reported. Aggregate CTR must be weighted by impressions, never averaged across rows."
+    ]
+  }
+}
