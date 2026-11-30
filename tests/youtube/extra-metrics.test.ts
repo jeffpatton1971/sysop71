@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { collectExtra, latestFiles, parseBulkCsv } from '../../scripts/youtube-extra-metrics';
+import { collectExtra, latestFiles, parseBulkCsv, validateBulkReport } from '../../scripts/youtube-extra-metrics';
 import { CHANNEL_ID, type Bundle, type GetJson } from '../../scripts/youtube-analytics-lib';
 import { extraSummary } from '../../scripts/youtube-extra-summary';
 import { publicSummary, validatePublicHtml } from '../../scripts/export-youtube-reports';
@@ -20,6 +20,13 @@ test('bulk CSV preserves identifiers, quoted cells and unknowns while parsing me
 test('bulk revisions replace the same reporting interval instead of adding to it', () => {
   const a = { startTime: '2026-11-01', endTime: '2026-11-02', createTime: '2026-11-03', id: 'old' };
   assert.deepEqual(latestFiles([a, { ...a, createTime: '2026-11-04', id: 'new' }]).map(f => f.id), ['new']);
+});
+test('bulk reports reject missing metrics and blank counts rather than reporting zeros', () => {
+  assert.throws(() => validateBulkReport(parseBulkCsv('date,channel_id,video_id\n'), 'channel_reach_basic_a1'), /missing required/);
+  const header = 'date,channel_id,video_id,end_screen_element_impressions,end_screen_element_clicks\n';
+  assert.throws(() => validateBulkReport(parseBulkCsv(header + `20261122,${CHANNEL_ID},v1,,0\n`), 'channel_end_screens_a2'), /missing or invalid count/);
+  validateBulkReport(parseBulkCsv(header + `20261122,${CHANNEL_ID},v1,0,0\n`), 'channel_end_screens_a2');
+  validateBulkReport(parseBulkCsv(header), 'channel_end_screens_a2');
 });
 test('existing bulk jobs are reused and generation delays are explicitly pending', async () => {
   const get: GetJson = async <T>(endpoint: string) => (endpoint.endsWith('reportTypes') ? { reportTypes: [{ id: 'channel_reach_basic_a1' }, { id: 'channel_end_screens_a2' }] } : endpoint.endsWith('/jobs') ? { jobs: [{ id: 'reach', reportTypeId: 'channel_reach_basic_a1' }, { id: 'end', reportTypeId: 'channel_end_screens_a2' }] } : { reports: [] }) as T;
@@ -63,6 +70,21 @@ test('disabled Reporting API retains a useful failure without discarding core an
   assert.equal(b.complete, true);
   assert.ok(extra.bulk.every(m => m.status === 'error' && m.error?.includes('403')));
 });
+test('valid bulk download selects the latest revision and preserves its observed counts', async () => {
+  const downloaded: string[] = [];
+  const interval = { startTime: '2026-11-22T08:00:00Z', endTime: '2026-11-23T08:00:00Z' };
+  const get: GetJson = async <T>(endpoint: string) => (endpoint.endsWith('reportTypes')
+    ? { reportTypes: [{ id: 'channel_reach_basic_a1' }] }
+    : endpoint.endsWith('/jobs') ? { jobs: [{ id: 'reach', reportTypeId: 'channel_reach_basic_a1' }] }
+    : { reports: [{ ...interval, id: 'old', createTime: '2026-11-23T08:00:00Z', downloadUrl: 'old' }, { ...interval, id: 'revised', createTime: '2026-11-24T08:00:00Z', downloadUrl: 'revised' }] }) as T;
+  const extra = await collectExtra(bundle(), get, async <T>() => { throw new Error('Existing job should be reused'); }, async url => {
+    downloaded.push(url);
+    return `date,channel_id,video_id,video_thumbnail_impressions,video_thumbnail_impressions_ctr\n20261122,${CHANNEL_ID},v1,120,0.05\n`;
+  });
+  assert.deepEqual(downloaded, ['revised']);
+  assert.equal(extra.bulk[0].status, 'ok');
+  assert.equal(extra.bulk[0].files[0].data.rows![0][3], 120);
+});
 
 test('reach summaries replace revisions, retain missing days and weight native CTR values', () => {
   const b = bundle();
@@ -73,6 +95,10 @@ test('reach summaries replace revisions, retain missing days and weight native C
   assert.equal(result.thumbnailCtrAsReturned, 0.028);
   assert.deepEqual(result.missingDates, ['2026-11-23']);
   assert.equal(result.status, 'partial');
+  b.extra.bulk[0].files[0].data.rows!.push(['20261122', CHANNEL_ID, 'v3', 0, '']);
+  assert.equal(extraSummary([b], '2026-11-22', '2026-11-23').bulk[0].thumbnailCtrAsReturned, 0.028);
+  b.extra.bulk[0].files[0].data.rows!.push(['20261122', CHANNEL_ID, 'v4', 1, '']);
+  assert.equal(extraSummary([b], '2026-11-22', '2026-11-23').bulk[0].thumbnailCtrAsReturned, null);
 });
 
 test('public report export omits raw daily records, source identifiers and arbitrary channel fields', () => {

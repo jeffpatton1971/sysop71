@@ -1,6 +1,6 @@
 import type { Bundle } from './youtube-analytics-lib';
 import { dates, records } from './youtube-report-history';
-import { latestFiles } from './youtube-extra-metrics';
+import { latestFiles, validateBulkReport } from './youtube-extra-metrics';
 
 export function extraSummary(bundles: Bundle[], start: string, end: string) {
   const ordered = [...bundles].sort((a, b) => a.collectedAt.localeCompare(b.collectedAt));
@@ -11,6 +11,7 @@ export function extraSummary(bundles: Bundle[], start: string, end: string) {
     const files = latestFiles(available.flatMap(b => b.extra!.bulk.filter(m => m.type === type).flatMap(m => m.files)));
     const observed = new Set<string>();
     const rows = files.flatMap(file => {
+      validateBulkReport(file.data, type);
       const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(file.startTime));
       if (day >= start && day <= end) observed.add(day);
       return records(file.data).filter(row => {
@@ -24,8 +25,9 @@ export function extraSummary(bundles: Bundle[], start: string, end: string) {
     const impressions = type === 'channel_reach_basic_a1' ? numeric('video_thumbnail_impressions') : numeric('end_screen_element_impressions');
     const clicks = type === 'channel_end_screens_a2' ? numeric('end_screen_element_clicks') : undefined;
     // Keep thumbnail CTR in Google's native units until live values verify the scale.
-    const weightedCtr = type === 'channel_reach_basic_a1' && impressions > 0 && rows.every(r => r.video_thumbnail_impressions_ctr !== '')
-      ? rows.reduce((s, r) => s + Number(r.video_thumbnail_impressions) * Number(r.video_thumbnail_impressions_ctr), 0) / impressions : null;
+    const exposedRows = rows.filter(r => Number(r.video_thumbnail_impressions) > 0);
+    const weightedCtr = type === 'channel_reach_basic_a1' && impressions > 0 && exposedRows.every(r => typeof r.video_thumbnail_impressions_ctr === 'number')
+      ? exposedRows.reduce((s, r) => s + Number(r.video_thumbnail_impressions) * Number(r.video_thumbnail_impressions_ctr), 0) / impressions : null;
     return { type, reportTypeId: state?.reportTypeId, status: observed.size ? (missingDates.length ? 'partial' : 'available') : (state?.status === 'ok' ? 'no-coverage' : state?.status || 'not-collected'), availableDays: observed.size, missingDates,
       impressions: observed.size ? impressions : null, clicks: observed.size ? clicks : undefined,
       clickRate: clicks !== undefined && impressions > 0 ? clicks / impressions : null, thumbnailCtrAsReturned: weightedCtr };

@@ -80,6 +80,10 @@ npm ci
 npx tsx scripts/authorize-youtube.ts --client-id <copy the existing web client ID from Google Cloud>
 ```
 
+Both local helpers default to `main`. Before PR #6 is merged, append
+`--ref codex/youtube-local-analytics` to authorization and collection commands.
+After merge, the defaults continue working if the temporary branch is deleted.
+
 Run it on the same computer as the browser, while signed in to GitHub CLI with
 permission to manage this repository's Actions secrets and run workflows.
 Local port 80 must be free. Open the printed Google sign-in link, select the
@@ -91,7 +95,10 @@ only on the local loopback interface, and never prints the authorization code.
 It uploads the one-time code and verifier through standard input into the
 encrypted `YT_OAUTH_GRANT` GitHub repository secret and dispatches the branch's
 backfill workflow with `renew_authorization=true`. No code or token is passed in
-workflow inputs. The helper deletes this temporary secret after the run.
+workflow inputs. The helper deletes this temporary secret after confirming the
+run has completed, including a terminal failure. If dispatch or completion is
+uncertain, it preserves the secret and asks the owner to check the run before
+removing it, so a queued workflow does not lose its authorization payload.
 
 The renewal workflow exchanges that code using `YT_CLIENT_ID` and
 `YT_CLIENT_SECRET`, checks the exact read-only scopes and authorized channel,
@@ -133,8 +140,8 @@ artifacts from `jeffpatton1971/sysop71`.
 npm run youtube:collect -- --start 2026-09-01 --end 2026-11-20
 ```
 
-Until this draft is merged, the default workflow branch is
-`codex/youtube-local-analytics`. After merge, pass `--ref main`. Choose a window
+Until this draft is merged, pass `--ref codex/youtube-local-analytics`.
+After merge, the default workflow branch is `main`. Choose a window
 of 1–90 days. Reports are saved in a unique folder under `.tmp/youtube-reports/`,
 which is excluded from Git and the website build. The chat schedules described
 below invoke collection; no GitHub cron is enabled.
@@ -210,7 +217,8 @@ Google generates initial files asynchronously, normally within 48 hours.
 New jobs provide approximately 30 days of prior history, not an unrestricted
 September backfill. Later collections download available files; the private
 archive retains them and replaces revised reporting intervals without adding
-revisions twice. Missing days remain explicit. CTR is weighted by impressions
+revisions twice. Missing required CSV columns or blank counts reject that file
+instead of manufacturing zero activity. Missing days remain explicit. CTR is weighted by impressions
 and retained in Google's native units until the live response scale is verified.
 
 Retention requests cover the ten most-engaged full-length videos in the final
@@ -291,7 +299,7 @@ The schedules remain Sunday at midnight and the first of each month at midnight,
 America/Chicago. They collect available extra metrics, report missing coverage,
 and update the readable archive. This directory is not automatically served by
 the website: website routing or deployment is a separate change. PR #6 remains
-a draft until reviewed; the collector can run from its branch meanwhile.
+subject to review; the collector can run from its branch before merge.
 
 ### Checks
 

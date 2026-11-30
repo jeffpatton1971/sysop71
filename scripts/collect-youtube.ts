@@ -27,7 +27,7 @@ function gh(args: string[], input?: string, timeout = 60_000): Promise<string> {
 
 async function main(): Promise<void> {
   const { values } = parseArgs({ options: {
-    start: { type: 'string' }, end: { type: 'string' }, ref: { type: 'string', default: 'codex/youtube-local-analytics' }, help: { type: 'boolean' },
+    start: { type: 'string' }, end: { type: 'string' }, ref: { type: 'string', default: 'main' }, help: { type: 'boolean' },
   } });
   if (values.help) { console.log('Usage: npm run youtube:collect -- --start YYYY-MM-DD --end YYYY-MM-DD [--ref branch]\nReports are saved locally under .tmp/youtube-reports/. GitHub fetches and encrypts data using the existing Key Vault grant.'); return; }
   const start = values.start || '';

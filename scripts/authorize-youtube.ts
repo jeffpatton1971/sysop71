@@ -3,6 +3,7 @@ import { createServer } from 'node:http';
 import { spawn } from 'node:child_process';
 import { parseArgs } from 'node:util';
 import { pathToFileURL } from 'node:url';
+import { waitForCollection, type RunState } from './youtube-workflow-wait';
 
 export const scopes = [
   'https://www.googleapis.com/auth/youtube.readonly',
@@ -10,7 +11,6 @@ export const scopes = [
 ];
 const repo = 'jeffpatton1971/sysop71';
 const channelId = 'UCPnbKK1hVXihEXLBOHhLRbg';
-const branch = 'codex/youtube-local-analytics';
 const secretName = 'YT_OAUTH_GRANT';
 export const redirectUri = 'http://localhost';
 
@@ -55,34 +55,44 @@ function gh(args: string[], input?: string, timeout = 60_000): Promise<{ status:
   });
 }
 
-async function submitGrant(clientId: string, code: string, verifier: string): Promise<void> {
+export async function submitGrant(clientId: string, code: string, verifier: string, ref = 'main', invoke = gh): Promise<void> {
   const payload = JSON.stringify({ clientId, channelId, code, verifier, redirectUri, createdAt: new Date().toISOString() });
   let saved = false;
+  let workflowMayBeRunning = false;
+  let terminal = false;
   try {
-    const upload = await gh(['secret', 'set', secretName, '--repo', repo], payload);
+    const upload = await invoke(['secret', 'set', secretName, '--repo', repo], payload);
     if (upload.status !== 0) throw new Error('Could not save the one-time authorization as an encrypted GitHub secret.');
     saved = true;
-    const dispatch = await gh(['workflow', 'run', 'backfill-youtube-metrics.yml', '--repo', repo, '--ref', branch, '-f', 'renew_authorization=true']);
+    workflowMayBeRunning = true;
+    const dispatch = await invoke(['workflow', 'run', 'backfill-youtube-metrics.yml', '--repo', repo, '--ref', ref, '-f', 'renew_authorization=true']);
     if (dispatch.status !== 0) throw new Error('Could not start the authorization workflow.');
     const match = dispatch.output.match(/https:\/\/github\.com\/jeffpatton1971\/sysop71\/actions\/runs\/(\d+)/);
     if (!match) throw new Error('Authorization dispatched, but its run ID was not returned. Check GitHub Actions.');
     console.log(`Authorization workflow: ${match[0]}`);
-    const result = await gh(['run', 'watch', match[1], '--repo', repo, '--exit-status', '--interval', '5'], undefined, 360_000);
-    if (result.status !== 0) throw new Error('The authorization workflow did not succeed. Inspect its sanitized summary.');
+    await waitForCollection(async () => {
+      const result = await invoke(['run', 'view', match[1], '--repo', repo, '--json', 'status,conclusion']);
+      if (result.status !== 0) throw new Error('Authorization workflow status is temporarily unavailable.');
+      const state = JSON.parse(result.output) as RunState;
+      terminal = state.status === 'completed';
+      return state;
+    });
     console.log('Verified read-only authorization saved in Azure Key Vault.');
   } finally {
-    if (saved) {
-      const cleanup = await gh(['secret', 'delete', secretName, '--repo', repo]);
+    if (saved && (!workflowMayBeRunning || terminal)) {
+      const cleanup = await invoke(['secret', 'delete', secretName, '--repo', repo]);
       if (cleanup.status !== 0) console.log('Remove the temporary YT_OAUTH_GRANT repository secret after checking the run.');
       else console.log('Removed the temporary one-time authorization secret.');
+    } else if (saved) {
+      console.log('Workflow completion is unconfirmed. Check GitHub Actions before removing the temporary YT_OAUTH_GRANT secret.');
     }
   }
 }
 
 async function main(): Promise<void> {
-  const { values } = parseArgs({ options: { 'client-id': { type: 'string' }, help: { type: 'boolean' } } });
+  const { values } = parseArgs({ options: { 'client-id': { type: 'string' }, ref: { type: 'string', default: 'main' }, help: { type: 'boolean' } } });
   if (values.help) {
-    console.log('Usage: npx tsx scripts/authorize-youtube.ts --client-id <existing Google web client ID>');
+    console.log('Usage: npx tsx scripts/authorize-youtube.ts --client-id <existing Google web client ID> [--ref branch]');
     return;
   }
   const clientId = values['client-id'] || '';
@@ -114,7 +124,7 @@ async function main(): Promise<void> {
     clearTimeout(timer);
     response.writeHead(303, { Location: '/complete' }); response.end();
     console.log('Google callback received. Verifying and storing the new authorization through GitHub.');
-    void submitGrant(clientId, code, authorization.verifier).then(() => finish()).catch(error => fail(error));
+    void submitGrant(clientId, code, authorization.verifier, values.ref).then(() => finish()).catch(error => fail(error));
   });
   const timer = setTimeout(() => fail(new Error('The sign-in window expired. Start the helper again.')), 15 * 60_000);
   server.on('error', () => fail(new Error('Could not listen on localhost port 80. Another application may already use that port.')));

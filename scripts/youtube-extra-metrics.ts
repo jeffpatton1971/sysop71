@@ -31,6 +31,23 @@ export function parseBulkCsv(text: string): Report {
     });
   }) };
 }
+export function validateBulkReport(data: Report, type: string): void {
+  const names = data.columnHeaders.map(h => h.name);
+  const counts = type === 'channel_reach_basic_a1'
+    ? ['video_thumbnail_impressions'] : ['end_screen_element_impressions', 'end_screen_element_clicks'];
+  const required = ['date', 'channel_id', 'video_id', ...counts,
+    ...(type === 'channel_reach_basic_a1' ? ['video_thumbnail_impressions_ctr'] : [])];
+  if (required.some(name => !names.includes(name))) throw new Error('Bulk report is missing required metric or dimension columns.');
+  for (const row of data.rows || []) {
+    for (const name of counts) {
+      const value = row[names.indexOf(name)];
+      if (typeof value !== 'number' || !Number.isSafeInteger(value) || value < 0) throw new Error('Bulk report has a missing or invalid count.');
+    }
+    const date = String(row[names.indexOf('date')]);
+    const iso = /^\d{8}$/.test(date) ? `${date.slice(0, 4)}-${date.slice(4, 6)}-${date.slice(6)}` : date;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(iso) || !Number.isFinite(Date.parse(iso)) || new Date(iso).toISOString().slice(0, 10) !== iso) throw new Error('Bulk report has an invalid reporting date.');
+  }
+}
 async function list<T>(get: GetJson, endpoint: string, property: string): Promise<T[]> {
   const values: T[] = [], seen = new Set<string>(); let token = '';
   do {
@@ -82,6 +99,7 @@ export async function collectExtra(bundle: Bundle, get: GetJson, post: PostJson,
           const data = parseBulkCsv(await download(file.downloadUrl));
           const channelIndex = data.columnHeaders.findIndex(h => h.name === 'channel_id');
           if (channelIndex < 0 || data.rows?.some(row => row[channelIndex] && row[channelIndex] !== CHANNEL_ID)) throw new Error('Bulk report channel mismatch.');
+          validateBulkReport(data, type);
           metric.files.push({ id: file.id, startTime: file.startTime, endTime: file.endTime, createTime: file.createTime, data });
         }
         if (metric.files.length) metric.status = 'ok';
