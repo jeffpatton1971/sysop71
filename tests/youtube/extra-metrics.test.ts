@@ -3,13 +3,13 @@ import assert from 'node:assert/strict';
 import { collectExtra, latestFiles, parseBulkCsv, validateBulkReport } from '../../scripts/youtube-extra-metrics';
 import { CHANNEL_ID, type Bundle, type GetJson } from '../../scripts/youtube-analytics-lib';
 import { extraSummary } from '../../scripts/youtube-extra-summary';
-import { publicSummary, validatePublicHtml } from '../../scripts/export-youtube-reports';
+import { publicSummary, validateReportText } from '../../scripts/export-youtube-reports';
 import { buildHistory, type DayRecord } from '../../scripts/youtube-report-history';
 const bundle = (): Bundle => ({ version: 1, channelId: CHANNEL_ID, requestId: 'a'.repeat(32), startDate: '2026-09-01', endDate: '2026-11-28', collectedAt: '2026-11-29T00:00:00Z', timezone: 'America/Los_Angeles', complete: true, reports: [], videos: [], notes: [] });
-test('public HTML permits HTTPS citations but rejects local paths and credential fields', () => {
-  validatePublicHtml('<a href="https://developers.google.com/youtube">Source</a>');
-  assert.throws(() => validatePublicHtml('<a href="C:/private/report.json">Source</a>'));
-  assert.throws(() => validatePublicHtml('access_token=secret'));
+test('report Markdown permits HTTPS citations but rejects local paths and credential fields', () => {
+  validateReportText('[Source](https://developers.google.com/youtube)');
+  assert.throws(() => validateReportText('[Source](C:/private/report.json)'));
+  assert.throws(() => validateReportText('access_token=secret'));
 });
 test('bulk CSV preserves identifiers, quoted cells and unknowns while parsing metrics', () => {
   const r = parseBulkCsv('date,video_id,video_thumbnail_impressions,video_thumbnail_impressions_ctr\r\n20261122,"ab,""cd",20,0.05\r\n20261123,,0,\r\n');
