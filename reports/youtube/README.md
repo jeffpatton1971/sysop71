@@ -8,6 +8,7 @@ The HTML archive is not automatically a route on the live website. Publishing a 
 
 - [monthly: 2026-10-01–2026-10-31](monthly/monthly-2026-10-01.html) ([data](monthly/monthly-2026-10-01.json))
 - [monthly: 2026-09-01–2026-09-30](monthly/monthly-2026-09-01.html) ([data](monthly/monthly-2026-09-01.json))
+- [weekly: 2026-11-29–2026-12-05](weekly/weekly-2026-11-29.html) ([data](weekly/weekly-2026-11-29.json)) — provisional
 - [weekly: 2026-11-22–2026-11-28](weekly/weekly-2026-11-22.html) ([data](weekly/weekly-2026-11-22.json)) — provisional
   - [Analysis and growth experiments](weekly/weekly-2026-11-22-feedback.html)
 - [weekly: 2026-11-15–2026-11-21](weekly/weekly-2026-11-15.html) ([data](weekly/weekly-2026-11-15.json))

@@ -201,7 +201,9 @@ Analytics and Data API v3. The existing `yt-analytics.readonly` scope authorizes
 Reporting API jobs; no broader permission or new token is required for this step.
 The collector discovers supported report types and reuses unexpired jobs, or
 creates one daily job for each of `channel_reach_basic_a1` (thumbnail impressions
-and CTR) and `channel_end_screens_a2` (end-screen impressions and clicks).
+and CTR) and an offered end-screen report (`channel_end_screens_a2`, or the
+documented `channel_end_screens_a1` when a2 is not offered). The selected version
+is recorded as `reportTypeId`; the end-screen archive family key remains stable.
 Creating reporting jobs does not change videos or channel content.
 
 Google generates initial files asynchronously, normally within 48 hours.
@@ -221,10 +223,12 @@ Supplementary results are stored under `extra` in `reports.json`. Their errors
 and pending states appear in the manifest and saved summaries. They do not
 invalidate an otherwise successful core collection: inspect their own coverage
 before making recommendations. An API-disabled error needs one-time project
-setup, not recurring manual exports. On November 29, the live collector returned
-retention for three videos; bulk reach/end-screen access was blocked because the
-Reporting API was disabled. Bulk downloads remain unverified until that setting
-is enabled and Google generates files.
+setup, not recurring manual exports. On November 30, the owner enabled the API
+and live collection succeeded. Reach and end-screen jobs both exist and are
+pending initial files. This channel offers end-screen version a1; a2 was not in
+its live catalogue. Retention returned curves for four videos for November
+23–29. Bulk downloads and CTR units remain unverified until Google generates
+the first files; pending coverage must not be reported as zero activity.
 
 ### Weekly and monthly history
 

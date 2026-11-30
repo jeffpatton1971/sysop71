@@ -26,7 +26,7 @@ export function extraSummary(bundles: Bundle[], start: string, end: string) {
     // Keep thumbnail CTR in Google's native units until live values verify the scale.
     const weightedCtr = type === 'channel_reach_basic_a1' && impressions > 0 && rows.every(r => r.video_thumbnail_impressions_ctr !== '')
       ? rows.reduce((s, r) => s + Number(r.video_thumbnail_impressions) * Number(r.video_thumbnail_impressions_ctr), 0) / impressions : null;
-    return { type, status: observed.size ? (missingDates.length ? 'partial' : 'available') : (state?.status === 'ok' ? 'no-coverage' : state?.status || 'not-collected'), availableDays: observed.size, missingDates,
+    return { type, reportTypeId: state?.reportTypeId, status: observed.size ? (missingDates.length ? 'partial' : 'available') : (state?.status === 'ok' ? 'no-coverage' : state?.status || 'not-collected'), availableDays: observed.size, missingDates,
       impressions: observed.size ? impressions : null, clicks: observed.size ? clicks : undefined,
       clickRate: clicks !== undefined && impressions > 0 ? clicks / impressions : null, thumbnailCtrAsReturned: weightedCtr };
   });
