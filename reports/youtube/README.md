@@ -8,10 +8,13 @@ Monthly AI review and GitHub recommendation issues are a possible future additio
 
 ## Reports
 
+- [monthly: 2026-11-01–2026-11-30](monthly/monthly-2026-11-01.md) ([data](monthly/monthly-2026-11-01.json))
 - [monthly: 2026-10-01–2026-10-31](monthly/monthly-2026-10-01.md) ([data](monthly/monthly-2026-10-01.json))
 - [monthly: 2026-09-01–2026-09-30](monthly/monthly-2026-09-01.md) ([data](monthly/monthly-2026-09-01.json))
-- [weekly: 2026-11-29–2026-12-05](weekly/weekly-2026-11-29.md) ([data](weekly/weekly-2026-11-29.json)) — open week
-- [weekly: 2026-11-22–2026-11-28](weekly/weekly-2026-11-22.md) ([data](weekly/weekly-2026-11-22.json)) — provisional
+- [weekly: 2026-12-06–2026-12-12](weekly/weekly-2026-12-06.md) ([data](weekly/weekly-2026-12-06.json)) — provisional
+  - [Analysis and growth experiments](weekly/weekly-2026-12-06-feedback.md)
+- [weekly: 2026-11-29–2026-12-05](weekly/weekly-2026-11-29.md) ([data](weekly/weekly-2026-11-29.json))
+- [weekly: 2026-11-22–2026-11-28](weekly/weekly-2026-11-22.md) ([data](weekly/weekly-2026-11-22.json))
   - [Analysis and growth experiments](weekly/weekly-2026-11-22-feedback.md)
 - [weekly: 2026-11-15–2026-11-21](weekly/weekly-2026-11-15.md) ([data](weekly/weekly-2026-11-15.json))
 - [weekly: 2026-11-08–2026-11-14](weekly/weekly-2026-11-08.md) ([data](weekly/weekly-2026-11-08.json))

@@ -3,25 +3,23 @@
   "start": "2026-11-22",
   "end": "2026-11-28",
   "due": "2026-11-29",
-  "generatedAt": "2026-11-30T15:12:40.567Z",
-  "asOf": "2026-11-30",
-  "complete": false,
+  "generatedAt": "2026-12-13T06:05:45.747Z",
+  "asOf": "2026-12-13",
+  "complete": true,
   "open": false,
-  "missingDates": [
-    "2026-11-28"
-  ],
+  "missingDates": [],
   "metrics": {
-    "views": 265,
-    "engagedViews": 158,
-    "estimatedMinutesWatched": 440,
+    "views": 301,
+    "engagedViews": 182,
+    "estimatedMinutesWatched": 530,
     "subscribersGained": 0,
     "subscribersLost": 0
   },
   "formats": {
     "videoOnDemand": {
-      "views": 264,
-      "engagedViews": 158,
-      "estimatedMinutesWatched": 440,
+      "views": 300,
+      "engagedViews": 182,
+      "estimatedMinutesWatched": 530,
       "subscribersGained": 0,
       "subscribersLost": 0
     },
@@ -112,9 +110,17 @@
     },
     {
       "day": "2026-11-27",
-      "views": 121,
+      "views": 120,
       "engagedViews": 81,
       "estimatedMinutesWatched": 244,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-28",
+      "views": 37,
+      "engagedViews": 24,
+      "estimatedMinutesWatched": 90,
       "subscribersGained": 0,
       "subscribersLost": 0
     }
@@ -124,37 +130,29 @@
       {
         "type": "channel_reach_basic_a1",
         "reportTypeId": "channel_reach_basic_a1",
-        "status": "pending",
-        "availableDays": 0,
-        "missingDates": [
-          "2026-11-22",
-          "2026-11-23",
-          "2026-11-24",
-          "2026-11-25",
-          "2026-11-26",
-          "2026-11-27",
-          "2026-11-28"
-        ],
-        "impressions": null,
+        "status": "available",
+        "availableDays": 7,
+        "missingDates": [],
+        "impressions": 16406,
         "clickRate": null,
-        "thumbnailCtrAsReturned": null
+        "thumbnailCtrAsReturned": 0.00798488357917835
       },
       {
         "type": "channel_end_screens_a2",
         "reportTypeId": "channel_end_screens_a1",
-        "status": "pending",
-        "availableDays": 0,
+        "status": "partial",
+        "availableDays": 1,
         "missingDates": [
           "2026-11-22",
           "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-26",
-          "2026-11-27",
-          "2026-11-28"
+          "2026-11-27"
         ],
-        "impressions": null,
-        "clickRate": null,
+        "impressions": 3,
+        "clicks": 0,
+        "clickRate": 0,
         "thumbnailCtrAsReturned": null
       }
     ],

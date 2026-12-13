@@ -1,0 +1,2936 @@
+{
+  "kind": "monthly",
+  "start": "2026-11-01",
+  "end": "2026-11-30",
+  "due": "2026-12-01",
+  "generatedAt": "2026-12-13T06:05:45.747Z",
+  "asOf": "2026-12-13",
+  "complete": true,
+  "open": false,
+  "missingDates": [],
+  "metrics": {
+    "views": 525,
+    "engagedViews": 301,
+    "estimatedMinutesWatched": 756,
+    "subscribersGained": 1,
+    "subscribersLost": 2
+  },
+  "formats": {
+    "shorts": {
+      "views": 12,
+      "engagedViews": 4,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    "videoOnDemand": {
+      "views": 513,
+      "engagedViews": 297,
+      "estimatedMinutesWatched": 756,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    "creatorContentTypeUnspecified": {
+      "views": 0,
+      "engagedViews": 0,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 1,
+      "subscribersLost": 2
+    }
+  },
+  "previous": {
+    "start": "2026-10-01",
+    "end": "2026-10-31",
+    "complete": true,
+    "days": 31,
+    "metrics": {
+      "views": 193,
+      "engagedViews": 90,
+      "estimatedMinutesWatched": 162,
+      "subscribersGained": 2,
+      "subscribersLost": 2
+    },
+    "formats": {
+      "shorts": {
+        "views": 62,
+        "engagedViews": 26,
+        "estimatedMinutesWatched": 6,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "videoOnDemand": {
+        "views": 131,
+        "engagedViews": 64,
+        "estimatedMinutesWatched": 156,
+        "subscribersGained": 2,
+        "subscribersLost": 0
+      },
+      "creatorContentTypeUnspecified": {
+        "views": 0,
+        "engagedViews": 0,
+        "estimatedMinutesWatched": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 2
+      }
+    }
+  },
+  "weeklySegments": [
+    {
+      "start": "2026-11-01",
+      "end": "2026-11-07",
+      "report": "weekly-2026-11-01",
+      "metrics": {
+        "views": 39,
+        "engagedViews": 25,
+        "estimatedMinutesWatched": 38,
+        "subscribersGained": 1,
+        "subscribersLost": 0
+      },
+      "observedDays": 7
+    },
+    {
+      "start": "2026-11-08",
+      "end": "2026-11-14",
+      "report": "weekly-2026-11-08",
+      "metrics": {
+        "views": 30,
+        "engagedViews": 19,
+        "estimatedMinutesWatched": 39,
+        "subscribersGained": 0,
+        "subscribersLost": 1
+      },
+      "observedDays": 7
+    },
+    {
+      "start": "2026-11-15",
+      "end": "2026-11-21",
+      "report": "weekly-2026-11-15",
+      "metrics": {
+        "views": 42,
+        "engagedViews": 20,
+        "estimatedMinutesWatched": 89,
+        "subscribersGained": 0,
+        "subscribersLost": 1
+      },
+      "observedDays": 7
+    },
+    {
+      "start": "2026-11-22",
+      "end": "2026-11-28",
+      "report": "weekly-2026-11-22",
+      "metrics": {
+        "views": 301,
+        "engagedViews": 182,
+        "estimatedMinutesWatched": 530,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "observedDays": 7
+    },
+    {
+      "start": "2026-11-29",
+      "end": "2026-11-30",
+      "report": "weekly-2026-11-29",
+      "metrics": {
+        "views": 113,
+        "engagedViews": 55,
+        "estimatedMinutesWatched": 60,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "observedDays": 2
+    }
+  ],
+  "daily": [
+    {
+      "day": "2026-11-01",
+      "views": 6,
+      "engagedViews": 1,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-02",
+      "views": 8,
+      "engagedViews": 4,
+      "estimatedMinutesWatched": 13,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-03",
+      "views": 3,
+      "engagedViews": 3,
+      "estimatedMinutesWatched": 1,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-04",
+      "views": 4,
+      "engagedViews": 3,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-05",
+      "views": 7,
+      "engagedViews": 5,
+      "estimatedMinutesWatched": 2,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-06",
+      "views": 5,
+      "engagedViews": 4,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-07",
+      "views": 6,
+      "engagedViews": 5,
+      "estimatedMinutesWatched": 22,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-08",
+      "views": 3,
+      "engagedViews": 2,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-11-09",
+      "views": 5,
+      "engagedViews": 2,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-10",
+      "views": 3,
+      "engagedViews": 0,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-11",
+      "views": 4,
+      "engagedViews": 4,
+      "estimatedMinutesWatched": 29,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-12",
+      "views": 2,
+      "engagedViews": 1,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-13",
+      "views": 8,
+      "engagedViews": 7,
+      "estimatedMinutesWatched": 7,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-14",
+      "views": 5,
+      "engagedViews": 3,
+      "estimatedMinutesWatched": 3,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-15",
+      "views": 4,
+      "engagedViews": 2,
+      "estimatedMinutesWatched": 39,
+      "subscribersGained": 0,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-11-16",
+      "views": 5,
+      "engagedViews": 1,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-17",
+      "views": 6,
+      "engagedViews": 4,
+      "estimatedMinutesWatched": 5,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-18",
+      "views": 1,
+      "engagedViews": 0,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-19",
+      "views": 3,
+      "engagedViews": 0,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-20",
+      "views": 11,
+      "engagedViews": 6,
+      "estimatedMinutesWatched": 42,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-21",
+      "views": 12,
+      "engagedViews": 7,
+      "estimatedMinutesWatched": 3,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-22",
+      "views": 10,
+      "engagedViews": 7,
+      "estimatedMinutesWatched": 1,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-23",
+      "views": 11,
+      "engagedViews": 5,
+      "estimatedMinutesWatched": 3,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-24",
+      "views": 63,
+      "engagedViews": 34,
+      "estimatedMinutesWatched": 154,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-25",
+      "views": 34,
+      "engagedViews": 19,
+      "estimatedMinutesWatched": 15,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-26",
+      "views": 26,
+      "engagedViews": 12,
+      "estimatedMinutesWatched": 23,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-27",
+      "views": 120,
+      "engagedViews": 81,
+      "estimatedMinutesWatched": 244,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-28",
+      "views": 37,
+      "engagedViews": 24,
+      "estimatedMinutesWatched": 90,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-29",
+      "views": 42,
+      "engagedViews": 9,
+      "estimatedMinutesWatched": 8,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-30",
+      "views": 71,
+      "engagedViews": 46,
+      "estimatedMinutesWatched": 52,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    }
+  ],
+  "extra": {
+    "bulk": [
+      {
+        "type": "channel_reach_basic_a1",
+        "reportTypeId": "channel_reach_basic_a1",
+        "status": "available",
+        "availableDays": 30,
+        "missingDates": [],
+        "impressions": 23319,
+        "clickRate": null,
+        "thumbnailCtrAsReturned": 0.008233629229383765
+      },
+      {
+        "type": "channel_end_screens_a2",
+        "reportTypeId": "channel_end_screens_a1",
+        "status": "partial",
+        "availableDays": 11,
+        "missingDates": [
+          "2026-11-01",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-08",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-19",
+          "2026-11-22",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-26",
+          "2026-11-27",
+          "2026-11-29"
+        ],
+        "impressions": 9,
+        "clicks": 0,
+        "clickRate": 0,
+        "thumbnailCtrAsReturned": null
+      }
+    ],
+    "retention": [
+      {
+        "video": "ctgO362J2Do",
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28",
+        "status": "ok",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": [
+            [
+              0.01,
+              0.9722,
+              0.27475000000000005
+            ],
+            [
+              0.02,
+              0.4167,
+              0.18285
+            ],
+            [
+              0.03,
+              0.22219999999999998,
+              0.12095
+            ],
+            [
+              0.04,
+              0.22219999999999998,
+              0.09850000000000003
+            ],
+            [
+              0.05,
+              0.22219999999999998,
+              0.08884999999999998
+            ],
+            [
+              0.06,
+              0.16670000000000001,
+              0.08295000000000002
+            ],
+            [
+              0.07,
+              0.1389,
+              0.0786
+            ],
+            [
+              0.08,
+              0.11109999999999999,
+              0.07455
+            ],
+            [
+              0.09,
+              0.11109999999999999,
+              0.07179999999999997
+            ],
+            [
+              0.1,
+              0.11109999999999999,
+              0.07100000000000001
+            ],
+            [
+              0.11,
+              0.11109999999999999,
+              0.07140000000000002
+            ],
+            [
+              0.12,
+              0.1389,
+              0.0731
+            ],
+            [
+              0.13,
+              0.11109999999999999,
+              0.07615
+            ],
+            [
+              0.14,
+              0.11109999999999999,
+              0.0806
+            ],
+            [
+              0.15,
+              0.11109999999999999,
+              0.08715000000000006
+            ],
+            [
+              0.16,
+              0.1389,
+              0.0953
+            ],
+            [
+              0.17,
+              0.1389,
+              0.10365000000000002
+            ],
+            [
+              0.18,
+              0.1389,
+              0.11145000000000005
+            ],
+            [
+              0.19,
+              0.11109999999999999,
+              0.11840000000000006
+            ],
+            [
+              0.2,
+              0.11109999999999999,
+              0.12409999999999999
+            ],
+            [
+              0.21,
+              0.1389,
+              0.12874999999999998
+            ],
+            [
+              0.22,
+              0.11109999999999999,
+              0.1331
+            ],
+            [
+              0.23,
+              0.11109999999999999,
+              0.13844999999999996
+            ],
+            [
+              0.24,
+              0.0833,
+              0.14649999999999996
+            ],
+            [
+              0.25,
+              0.0833,
+              0.15850000000000003
+            ],
+            [
+              0.26,
+              0.0833,
+              0.17604999999999998
+            ],
+            [
+              0.27,
+              0.0833,
+              0.20105
+            ],
+            [
+              0.28,
+              0.0833,
+              0.235
+            ],
+            [
+              0.29,
+              0.0833,
+              0.2779
+            ],
+            [
+              0.3,
+              0.0833,
+              0.32694999999999996
+            ],
+            [
+              0.31,
+              0.0833,
+              0.37645
+            ],
+            [
+              0.32,
+              0.0833,
+              0.4194
+            ],
+            [
+              0.33,
+              0.0833,
+              0.44965
+            ],
+            [
+              0.34,
+              0.0833,
+              0.4668
+            ],
+            [
+              0.35,
+              0.0833,
+              0.47505
+            ],
+            [
+              0.36,
+              0.0833,
+              0.47795
+            ],
+            [
+              0.37,
+              0.11109999999999999,
+              0.4766
+            ],
+            [
+              0.38,
+              0.11109999999999999,
+              0.47105
+            ],
+            [
+              0.39,
+              0.11109999999999999,
+              0.4599
+            ],
+            [
+              0.4,
+              0.11109999999999999,
+              0.4403
+            ],
+            [
+              0.41,
+              0.11109999999999999,
+              0.4104
+            ],
+            [
+              0.42,
+              0.11109999999999999,
+              0.37175
+            ],
+            [
+              0.43,
+              0.11109999999999999,
+              0.3298
+            ],
+            [
+              0.44,
+              0.0833,
+              0.2903
+            ],
+            [
+              0.45,
+              0.0833,
+              0.2573
+            ],
+            [
+              0.46,
+              0.0833,
+              0.23304999999999998
+            ],
+            [
+              0.47,
+              0.0833,
+              0.21800000000000003
+            ],
+            [
+              0.48,
+              0.0833,
+              0.21155000000000002
+            ],
+            [
+              0.49,
+              0.0833,
+              0.2127
+            ],
+            [
+              0.5,
+              0.0833,
+              0.22065
+            ],
+            [
+              0.51,
+              0.0833,
+              0.23465000000000003
+            ],
+            [
+              0.52,
+              0.0833,
+              0.25365
+            ],
+            [
+              0.53,
+              0.0833,
+              0.27605
+            ],
+            [
+              0.54,
+              0.0833,
+              0.29989999999999994
+            ],
+            [
+              0.55,
+              0.0833,
+              0.32305
+            ],
+            [
+              0.56,
+              0.0833,
+              0.34365
+            ],
+            [
+              0.57,
+              0.0833,
+              0.36060000000000003
+            ],
+            [
+              0.58,
+              0.0833,
+              0.3731
+            ],
+            [
+              0.59,
+              0.0833,
+              0.3806
+            ],
+            [
+              0.6,
+              0.0833,
+              0.38295
+            ],
+            [
+              0.61,
+              0.0833,
+              0.3799
+            ],
+            [
+              0.62,
+              0.0833,
+              0.37105
+            ],
+            [
+              0.63,
+              0.0833,
+              0.35565
+            ],
+            [
+              0.64,
+              0.0833,
+              0.3332
+            ],
+            [
+              0.65,
+              0.0833,
+              0.30335
+            ],
+            [
+              0.66,
+              0.0833,
+              0.267
+            ],
+            [
+              0.67,
+              0.0833,
+              0.2272
+            ],
+            [
+              0.68,
+              0.0833,
+              0.1876
+            ],
+            [
+              0.69,
+              0.0833,
+              0.15134999999999998
+            ],
+            [
+              0.7,
+              0.0833,
+              0.12075000000000002
+            ],
+            [
+              0.71,
+              0.0833,
+              0.09700000000000003
+            ],
+            [
+              0.72,
+              0.0833,
+              0.07950000000000002
+            ],
+            [
+              0.73,
+              0.0833,
+              0.06709999999999999
+            ],
+            [
+              0.74,
+              0.0833,
+              0.05895000000000006
+            ],
+            [
+              0.75,
+              0.0833,
+              0.05399999999999999
+            ],
+            [
+              0.76,
+              0.0833,
+              0.05115000000000003
+            ],
+            [
+              0.77,
+              0.0556,
+              0.05009999999999998
+            ],
+            [
+              0.78,
+              0.0556,
+              0.05109999999999998
+            ],
+            [
+              0.79,
+              0.0556,
+              0.05409999999999998
+            ],
+            [
+              0.8,
+              0.0556,
+              0.059350000000000014
+            ],
+            [
+              0.81,
+              0.0556,
+              0.06819999999999998
+            ],
+            [
+              0.82,
+              0.0556,
+              0.08240000000000003
+            ],
+            [
+              0.83,
+              0.0556,
+              0.10229999999999995
+            ],
+            [
+              0.84,
+              0.0556,
+              0.13115000000000004
+            ],
+            [
+              0.85,
+              0.0556,
+              0.17420000000000002
+            ],
+            [
+              0.86,
+              0.0556,
+              0.22825
+            ],
+            [
+              0.87,
+              0.0556,
+              0.28325
+            ],
+            [
+              0.88,
+              0.0556,
+              0.33025
+            ],
+            [
+              0.89,
+              0.0556,
+              0.3654
+            ],
+            [
+              0.9,
+              0.0556,
+              0.38945
+            ],
+            [
+              0.91,
+              0.0556,
+              0.40455
+            ],
+            [
+              0.92,
+              0.0556,
+              0.41375
+            ],
+            [
+              0.93,
+              0.0556,
+              0.4208
+            ],
+            [
+              0.94,
+              0.0833,
+              0.4266
+            ],
+            [
+              0.95,
+              0.0556,
+              0.42835
+            ],
+            [
+              0.96,
+              0.0556,
+              0.4263
+            ],
+            [
+              0.97,
+              0.0556,
+              0.42264999999999997
+            ],
+            [
+              0.98,
+              0.0556,
+              0.4184
+            ],
+            [
+              0.99,
+              0.0556,
+              0.4141
+            ],
+            [
+              1,
+              0.0556,
+              0.41065
+            ]
+          ]
+        }
+      },
+      {
+        "video": "bpbF5fTrpm8",
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28",
+        "status": "ok",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": [
+            [
+              0.01,
+              1,
+              0.19319999999999998
+            ],
+            [
+              0.02,
+              0.5,
+              0.10115000000000002
+            ],
+            [
+              0.03,
+              0.2857,
+              0.04520000000000002
+            ],
+            [
+              0.04,
+              0.2143,
+              0.03244999999999998
+            ],
+            [
+              0.05,
+              0.2143,
+              0.031100000000000017
+            ],
+            [
+              0.06,
+              0.1429,
+              0.03005000000000002
+            ],
+            [
+              0.07,
+              0.1429,
+              0.026599999999999957
+            ],
+            [
+              0.08,
+              0.1429,
+              0.021199999999999997
+            ],
+            [
+              0.09,
+              0.1429,
+              0.017749999999999988
+            ],
+            [
+              0.1,
+              0.1429,
+              0.01655000000000001
+            ],
+            [
+              0.11,
+              0.1429,
+              0.015949999999999964
+            ],
+            [
+              0.12,
+              0.07139999999999999,
+              0.01545000000000002
+            ],
+            [
+              0.13,
+              0.07139999999999999,
+              0.01545000000000002
+            ],
+            [
+              0.14,
+              0.07139999999999999,
+              0.01765
+            ]
+          ]
+        }
+      },
+      {
+        "video": "L0iw5PPjW4M",
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28",
+        "status": "ok",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": [
+            [
+              0.01,
+              0.9231,
+              0.21850000000000003
+            ],
+            [
+              0.02,
+              0.3846,
+              0.14329999999999998
+            ],
+            [
+              0.03,
+              0.3077,
+              0.09725
+            ],
+            [
+              0.04,
+              0.23079999999999998,
+              0.0867
+            ],
+            [
+              0.05,
+              0.23079999999999998,
+              0.08600000000000002
+            ],
+            [
+              0.06,
+              0.23079999999999998,
+              0.08675
+            ],
+            [
+              0.07,
+              0.15380000000000002,
+              0.08784999999999998
+            ],
+            [
+              0.08,
+              0.15380000000000002,
+              0.08755000000000002
+            ],
+            [
+              0.09,
+              0.15380000000000002,
+              0.08625
+            ],
+            [
+              0.1,
+              0.15380000000000002,
+              0.08789999999999998
+            ],
+            [
+              0.11,
+              0.15380000000000002,
+              0.09265000000000001
+            ],
+            [
+              0.12,
+              0.15380000000000002,
+              0.09905000000000003
+            ],
+            [
+              0.13,
+              0.15380000000000002,
+              0.10775000000000001
+            ],
+            [
+              0.14,
+              0.15380000000000002,
+              0.11719999999999997
+            ],
+            [
+              0.15,
+              0.15380000000000002,
+              0.12170000000000003
+            ],
+            [
+              0.16,
+              0.15380000000000002,
+              0.11939999999999995
+            ],
+            [
+              0.17,
+              0.15380000000000002,
+              0.11125000000000002
+            ],
+            [
+              0.18,
+              0.15380000000000002,
+              0.09804999999999997
+            ],
+            [
+              0.19,
+              0.15380000000000002,
+              0.08104999999999996
+            ],
+            [
+              0.2,
+              0.23079999999999998,
+              0.06345
+            ],
+            [
+              0.21,
+              0.15380000000000002,
+              0.04909999999999998
+            ],
+            [
+              0.22,
+              0.15380000000000002,
+              0.04025000000000001
+            ],
+            [
+              0.23,
+              0.15380000000000002,
+              0.0363
+            ],
+            [
+              0.24,
+              0.15380000000000002,
+              0.03454999999999997
+            ],
+            [
+              0.25,
+              0.07690000000000001,
+              0.03310000000000002
+            ],
+            [
+              0.26,
+              0.07690000000000001,
+              0.03165000000000001
+            ],
+            [
+              0.27,
+              0.07690000000000001,
+              0.030200000000000005
+            ],
+            [
+              0.28,
+              0.07690000000000001,
+              0.02889999999999998
+            ],
+            [
+              0.29,
+              0.07690000000000001,
+              0.027849999999999986
+            ],
+            [
+              0.3,
+              0.07690000000000001,
+              0.02695000000000003
+            ],
+            [
+              0.31,
+              0.07690000000000001,
+              0.026150000000000007
+            ],
+            [
+              0.32,
+              0.07690000000000001,
+              0.025249999999999995
+            ],
+            [
+              0.39,
+              0.07690000000000001,
+              0.02240000000000003
+            ]
+          ]
+        }
+      },
+      {
+        "video": "iEZSIz5ikwo",
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28",
+        "status": "empty",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": []
+        }
+      },
+      {
+        "video": "85_-0Yu-2t0",
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28",
+        "status": "empty",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": []
+        }
+      },
+      {
+        "video": "zrW4ZfR-nrE",
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28",
+        "status": "empty",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": []
+        }
+      },
+      {
+        "video": "modJlmiNH8o",
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28",
+        "status": "empty",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": []
+        }
+      },
+      {
+        "video": "ZKnUeNBMj7s",
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28",
+        "status": "empty",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": []
+        }
+      },
+      {
+        "video": "bTtsaQqUuE4",
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28",
+        "status": "empty",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": []
+        }
+      },
+      {
+        "video": "BkQYYDqMMrc",
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28",
+        "status": "empty",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": []
+        }
+      },
+      {
+        "video": "Cy89l2MJoJ4",
+        "startDate": "2026-11-23",
+        "endDate": "2026-11-29",
+        "status": "ok",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": [
+            [
+              0.01,
+              1.0273999999999999,
+              0.29269999999999996
+            ],
+            [
+              0.02,
+              0.3836,
+              0.18714999999999998
+            ],
+            [
+              0.03,
+              0.35619999999999996,
+              0.11435000000000001
+            ],
+            [
+              0.04,
+              0.26030000000000003,
+              0.08784999999999998
+            ],
+            [
+              0.05,
+              0.17809999999999998,
+              0.07715000000000005
+            ],
+            [
+              0.06,
+              0.17809999999999998,
+              0.07020000000000004
+            ],
+            [
+              0.07,
+              0.1507,
+              0.06390000000000001
+            ],
+            [
+              0.08,
+              0.1096,
+              0.05719999999999997
+            ],
+            [
+              0.09,
+              0.1096,
+              0.05185000000000001
+            ],
+            [
+              0.1,
+              0.1096,
+              0.049449999999999994
+            ],
+            [
+              0.11,
+              0.08220000000000001,
+              0.04880000000000001
+            ],
+            [
+              0.12,
+              0.08220000000000001,
+              0.04794999999999999
+            ],
+            [
+              0.13,
+              0.06849999999999999,
+              0.044899999999999995
+            ],
+            [
+              0.14,
+              0.06849999999999999,
+              0.04025000000000001
+            ],
+            [
+              0.15,
+              0.0959,
+              0.03765000000000002
+            ],
+            [
+              0.16,
+              0.0959,
+              0.037250000000000005
+            ],
+            [
+              0.17,
+              0.08220000000000001,
+              0.03765000000000002
+            ],
+            [
+              0.18,
+              0.06849999999999999,
+              0.038849999999999996
+            ],
+            [
+              0.19,
+              0.06849999999999999,
+              0.041000000000000036
+            ],
+            [
+              0.2,
+              0.06849999999999999,
+              0.042950000000000044
+            ],
+            [
+              0.21,
+              0.06849999999999999,
+              0.04369999999999996
+            ],
+            [
+              0.22,
+              0.06849999999999999,
+              0.043149999999999966
+            ],
+            [
+              0.23,
+              0.06849999999999999,
+              0.0413
+            ],
+            [
+              0.24,
+              0.06849999999999999,
+              0.03909999999999997
+            ],
+            [
+              0.25,
+              0.06849999999999999,
+              0.03765000000000002
+            ],
+            [
+              0.26,
+              0.06849999999999999,
+              0.03710000000000002
+            ],
+            [
+              0.27,
+              0.06849999999999999,
+              0.03685000000000005
+            ],
+            [
+              0.28,
+              0.06849999999999999,
+              0.036650000000000016
+            ],
+            [
+              0.29,
+              0.041100000000000005,
+              0.03649999999999998
+            ],
+            [
+              0.3,
+              0.0548,
+              0.03645000000000004
+            ],
+            [
+              0.31,
+              0.0274,
+              0.03639999999999999
+            ],
+            [
+              0.32,
+              0.0274,
+              0.03634999999999999
+            ],
+            [
+              0.33,
+              0.0274,
+              0.036250000000000004
+            ],
+            [
+              0.34,
+              0.0274,
+              0.03634999999999999
+            ],
+            [
+              0.35,
+              0.041100000000000005,
+              0.03674999999999995
+            ],
+            [
+              0.36,
+              0.041100000000000005,
+              0.03784999999999994
+            ],
+            [
+              0.37,
+              0.041100000000000005,
+              0.04119999999999996
+            ],
+            [
+              0.38,
+              0.0274,
+              0.04830000000000001
+            ],
+            [
+              0.39,
+              0.0274,
+              0.058650000000000035
+            ],
+            [
+              0.4,
+              0.0274,
+              0.07179999999999997
+            ],
+            [
+              0.41,
+              0.0274,
+              0.08795000000000003
+            ],
+            [
+              0.42,
+              0.041100000000000005,
+              0.10704999999999998
+            ],
+            [
+              0.43,
+              0.0274,
+              0.12825000000000003
+            ],
+            [
+              0.44,
+              0.0274,
+              0.15000000000000002
+            ],
+            [
+              0.45,
+              0.0274,
+              0.17090000000000005
+            ],
+            [
+              0.46,
+              0.041100000000000005,
+              0.18980000000000002
+            ],
+            [
+              0.47,
+              0.041100000000000005,
+              0.2066
+            ],
+            [
+              0.48,
+              0.0274,
+              0.22165
+            ],
+            [
+              0.49,
+              0.0274,
+              0.23545
+            ],
+            [
+              0.5,
+              0.0274,
+              0.24895
+            ],
+            [
+              0.51,
+              0.0274,
+              0.26285000000000003
+            ],
+            [
+              0.52,
+              0.0274,
+              0.27745
+            ],
+            [
+              0.53,
+              0.0274,
+              0.2923
+            ],
+            [
+              0.54,
+              0.0274,
+              0.30710000000000004
+            ],
+            [
+              0.55,
+              0.0274,
+              0.32135
+            ],
+            [
+              0.56,
+              0.0274,
+              0.33455
+            ],
+            [
+              0.57,
+              0.0274,
+              0.3467
+            ],
+            [
+              0.58,
+              0.0274,
+              0.3577
+            ],
+            [
+              0.59,
+              0.041100000000000005,
+              0.3675
+            ],
+            [
+              0.6,
+              0.0274,
+              0.3765
+            ],
+            [
+              0.61,
+              0.0274,
+              0.3856
+            ],
+            [
+              0.62,
+              0.0274,
+              0.39535
+            ],
+            [
+              0.63,
+              0.0274,
+              0.4062
+            ],
+            [
+              0.64,
+              0.0274,
+              0.41795
+            ],
+            [
+              0.65,
+              0.0274,
+              0.42985
+            ],
+            [
+              0.66,
+              0.0274,
+              0.44105
+            ],
+            [
+              0.67,
+              0.0274,
+              0.45115
+            ],
+            [
+              0.68,
+              0.0274,
+              0.4598
+            ],
+            [
+              0.69,
+              0.0274,
+              0.4663
+            ],
+            [
+              0.7,
+              0.0274,
+              0.4711
+            ],
+            [
+              0.71,
+              0.0274,
+              0.4748
+            ],
+            [
+              0.72,
+              0.0274,
+              0.47735
+            ],
+            [
+              0.73,
+              0.0274,
+              0.4785
+            ],
+            [
+              0.74,
+              0.0274,
+              0.4783
+            ],
+            [
+              0.75,
+              0.0274,
+              0.47665
+            ],
+            [
+              0.76,
+              0.0274,
+              0.47375
+            ],
+            [
+              0.77,
+              0.041100000000000005,
+              0.46965
+            ],
+            [
+              0.78,
+              0.0274,
+              0.46425
+            ],
+            [
+              0.79,
+              0.0274,
+              0.45715
+            ],
+            [
+              0.8,
+              0.041100000000000005,
+              0.44889999999999997
+            ],
+            [
+              0.81,
+              0.041100000000000005,
+              0.44075
+            ],
+            [
+              0.82,
+              0.0274,
+              0.43325
+            ],
+            [
+              0.83,
+              0.0274,
+              0.426
+            ],
+            [
+              0.84,
+              0.0274,
+              0.42055
+            ],
+            [
+              0.85,
+              0.0274,
+              0.421
+            ],
+            [
+              0.86,
+              0.0274,
+              0.42625
+            ],
+            [
+              0.87,
+              0.0274,
+              0.43285
+            ],
+            [
+              0.88,
+              0.0274,
+              0.43935
+            ],
+            [
+              0.89,
+              0.0274,
+              0.44505
+            ],
+            [
+              0.9,
+              0.0274,
+              0.44935
+            ],
+            [
+              0.91,
+              0.0274,
+              0.45175
+            ],
+            [
+              0.92,
+              0.0274,
+              0.4531
+            ],
+            [
+              0.93,
+              0.0274,
+              0.4552
+            ],
+            [
+              0.94,
+              0.041100000000000005,
+              0.45725
+            ],
+            [
+              0.95,
+              0.0274,
+              0.45489999999999997
+            ],
+            [
+              0.96,
+              0.041100000000000005,
+              0.4478
+            ],
+            [
+              0.97,
+              0.0274,
+              0.43775
+            ],
+            [
+              0.98,
+              0.041100000000000005,
+              0.4255
+            ],
+            [
+              0.99,
+              0.041100000000000005,
+              0.4122
+            ],
+            [
+              1,
+              0.0274,
+              0.40125
+            ]
+          ]
+        }
+      },
+      {
+        "video": "ctgO362J2Do",
+        "startDate": "2026-11-23",
+        "endDate": "2026-11-29",
+        "status": "ok",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": [
+            [
+              0.01,
+              0.973,
+              0.27785000000000004
+            ],
+            [
+              0.02,
+              0.4324,
+              0.19305
+            ],
+            [
+              0.03,
+              0.2432,
+              0.13549999999999995
+            ],
+            [
+              0.04,
+              0.2432,
+              0.11395000000000005
+            ],
+            [
+              0.05,
+              0.2432,
+              0.10444999999999999
+            ],
+            [
+              0.06,
+              0.1892,
+              0.09885
+            ],
+            [
+              0.07,
+              0.16219999999999998,
+              0.09515000000000001
+            ],
+            [
+              0.08,
+              0.1351,
+              0.09215000000000001
+            ],
+            [
+              0.09,
+              0.1351,
+              0.09064999999999995
+            ],
+            [
+              0.1,
+              0.1351,
+              0.09084999999999999
+            ],
+            [
+              0.11,
+              0.1351,
+              0.09185000000000004
+            ],
+            [
+              0.12,
+              0.16219999999999998,
+              0.09439999999999998
+            ],
+            [
+              0.13,
+              0.1351,
+              0.0988
+            ],
+            [
+              0.14,
+              0.1351,
+              0.10450000000000004
+            ],
+            [
+              0.15,
+              0.1351,
+              0.11125000000000002
+            ],
+            [
+              0.16,
+              0.16219999999999998,
+              0.118
+            ],
+            [
+              0.17,
+              0.16219999999999998,
+              0.12314999999999998
+            ],
+            [
+              0.18,
+              0.16219999999999998,
+              0.12564999999999998
+            ],
+            [
+              0.19,
+              0.1351,
+              0.12505000000000005
+            ],
+            [
+              0.2,
+              0.1351,
+              0.12134999999999996
+            ],
+            [
+              0.21,
+              0.16219999999999998,
+              0.11520000000000002
+            ],
+            [
+              0.22,
+              0.1351,
+              0.10755000000000003
+            ],
+            [
+              0.23,
+              0.1351,
+              0.09960000000000002
+            ],
+            [
+              0.24,
+              0.1081,
+              0.0927
+            ],
+            [
+              0.25,
+              0.1081,
+              0.08805000000000002
+            ],
+            [
+              0.26,
+              0.1081,
+              0.08630000000000004
+            ],
+            [
+              0.27,
+              0.1081,
+              0.08795000000000003
+            ],
+            [
+              0.28,
+              0.1081,
+              0.09350000000000003
+            ],
+            [
+              0.29,
+              0.08109999999999999,
+              0.10359999999999997
+            ],
+            [
+              0.3,
+              0.08109999999999999,
+              0.11930000000000002
+            ],
+            [
+              0.31,
+              0.08109999999999999,
+              0.14165
+            ],
+            [
+              0.32,
+              0.08109999999999999,
+              0.17095
+            ],
+            [
+              0.33,
+              0.08109999999999999,
+              0.20600000000000002
+            ],
+            [
+              0.34,
+              0.08109999999999999,
+              0.24425000000000002
+            ],
+            [
+              0.35,
+              0.08109999999999999,
+              0.28164999999999996
+            ],
+            [
+              0.36,
+              0.08109999999999999,
+              0.3134
+            ],
+            [
+              0.37,
+              0.1081,
+              0.3355
+            ],
+            [
+              0.38,
+              0.1081,
+              0.34625
+            ],
+            [
+              0.39,
+              0.1081,
+              0.34565
+            ],
+            [
+              0.4,
+              0.1081,
+              0.33515
+            ],
+            [
+              0.41,
+              0.1081,
+              0.31679999999999997
+            ],
+            [
+              0.42,
+              0.1081,
+              0.29315
+            ],
+            [
+              0.43,
+              0.1081,
+              0.26749999999999996
+            ],
+            [
+              0.44,
+              0.08109999999999999,
+              0.24364999999999998
+            ],
+            [
+              0.45,
+              0.08109999999999999,
+              0.22425
+            ],
+            [
+              0.46,
+              0.08109999999999999,
+              0.21039999999999998
+            ],
+            [
+              0.47,
+              0.08109999999999999,
+              0.2027
+            ],
+            [
+              0.48,
+              0.08109999999999999,
+              0.2011
+            ],
+            [
+              0.49,
+              0.08109999999999999,
+              0.20539999999999997
+            ],
+            [
+              0.5,
+              0.08109999999999999,
+              0.21555000000000002
+            ],
+            [
+              0.51,
+              0.08109999999999999,
+              0.23114999999999997
+            ],
+            [
+              0.52,
+              0.08109999999999999,
+              0.25125
+            ],
+            [
+              0.53,
+              0.08109999999999999,
+              0.27444999999999997
+            ],
+            [
+              0.54,
+              0.08109999999999999,
+              0.2989
+            ],
+            [
+              0.55,
+              0.08109999999999999,
+              0.32245
+            ],
+            [
+              0.56,
+              0.08109999999999999,
+              0.3433
+            ],
+            [
+              0.57,
+              0.08109999999999999,
+              0.3604
+            ],
+            [
+              0.58,
+              0.08109999999999999,
+              0.37295
+            ],
+            [
+              0.59,
+              0.08109999999999999,
+              0.38055
+            ],
+            [
+              0.6,
+              0.08109999999999999,
+              0.38295
+            ],
+            [
+              0.61,
+              0.08109999999999999,
+              0.3799
+            ],
+            [
+              0.62,
+              0.08109999999999999,
+              0.371
+            ],
+            [
+              0.63,
+              0.08109999999999999,
+              0.35565
+            ],
+            [
+              0.64,
+              0.08109999999999999,
+              0.3332
+            ],
+            [
+              0.65,
+              0.08109999999999999,
+              0.3033
+            ],
+            [
+              0.66,
+              0.08109999999999999,
+              0.267
+            ],
+            [
+              0.67,
+              0.08109999999999999,
+              0.2272
+            ],
+            [
+              0.68,
+              0.08109999999999999,
+              0.1876
+            ],
+            [
+              0.69,
+              0.08109999999999999,
+              0.15134999999999998
+            ],
+            [
+              0.7,
+              0.08109999999999999,
+              0.12075000000000002
+            ],
+            [
+              0.71,
+              0.08109999999999999,
+              0.09700000000000003
+            ],
+            [
+              0.72,
+              0.08109999999999999,
+              0.07950000000000002
+            ],
+            [
+              0.73,
+              0.08109999999999999,
+              0.06709999999999999
+            ],
+            [
+              0.74,
+              0.08109999999999999,
+              0.05895000000000006
+            ],
+            [
+              0.75,
+              0.08109999999999999,
+              0.05399999999999999
+            ],
+            [
+              0.76,
+              0.08109999999999999,
+              0.05115000000000003
+            ],
+            [
+              0.77,
+              0.0541,
+              0.05009999999999998
+            ],
+            [
+              0.78,
+              0.0541,
+              0.05109999999999998
+            ],
+            [
+              0.79,
+              0.0541,
+              0.05409999999999998
+            ],
+            [
+              0.8,
+              0.0541,
+              0.059350000000000014
+            ],
+            [
+              0.81,
+              0.0541,
+              0.06819999999999998
+            ],
+            [
+              0.82,
+              0.0541,
+              0.08240000000000003
+            ],
+            [
+              0.83,
+              0.0541,
+              0.10229999999999995
+            ],
+            [
+              0.84,
+              0.0541,
+              0.13115000000000004
+            ],
+            [
+              0.85,
+              0.0541,
+              0.17420000000000002
+            ],
+            [
+              0.86,
+              0.0541,
+              0.22825
+            ],
+            [
+              0.87,
+              0.0541,
+              0.28325
+            ],
+            [
+              0.88,
+              0.0541,
+              0.33025
+            ],
+            [
+              0.89,
+              0.0541,
+              0.3654
+            ],
+            [
+              0.9,
+              0.0541,
+              0.38945
+            ],
+            [
+              0.91,
+              0.0541,
+              0.40455
+            ],
+            [
+              0.92,
+              0.0541,
+              0.41375
+            ],
+            [
+              0.93,
+              0.0541,
+              0.4208
+            ],
+            [
+              0.94,
+              0.08109999999999999,
+              0.4266
+            ],
+            [
+              0.95,
+              0.0541,
+              0.42835
+            ],
+            [
+              0.96,
+              0.0541,
+              0.4263
+            ],
+            [
+              0.97,
+              0.0541,
+              0.42264999999999997
+            ],
+            [
+              0.98,
+              0.0541,
+              0.4184
+            ],
+            [
+              0.99,
+              0.0541,
+              0.4141
+            ],
+            [
+              1,
+              0.0541,
+              0.41065
+            ]
+          ]
+        }
+      },
+      {
+        "video": "L0iw5PPjW4M",
+        "startDate": "2026-11-23",
+        "endDate": "2026-11-29",
+        "status": "ok",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": [
+            [
+              0.01,
+              0.9333,
+              0.21275
+            ],
+            [
+              0.02,
+              0.4,
+              0.12990000000000002
+            ],
+            [
+              0.03,
+              0.2667,
+              0.07919999999999999
+            ],
+            [
+              0.04,
+              0.2,
+              0.0676
+            ],
+            [
+              0.05,
+              0.2,
+              0.06685000000000002
+            ],
+            [
+              0.06,
+              0.2,
+              0.06744999999999995
+            ],
+            [
+              0.07,
+              0.1333,
+              0.06814999999999999
+            ],
+            [
+              0.08,
+              0.1333,
+              0.06715000000000004
+            ],
+            [
+              0.09,
+              0.1333,
+              0.065
+            ],
+            [
+              0.1,
+              0.1333,
+              0.06560000000000005
+            ],
+            [
+              0.11,
+              0.1333,
+              0.06939999999999996
+            ],
+            [
+              0.12,
+              0.1333,
+              0.07515
+            ],
+            [
+              0.13,
+              0.1333,
+              0.08395000000000002
+            ],
+            [
+              0.14,
+              0.1333,
+              0.09424999999999994
+            ],
+            [
+              0.15,
+              0.1333,
+              0.10039999999999999
+            ],
+            [
+              0.16,
+              0.1333,
+              0.10070000000000001
+            ],
+            [
+              0.17,
+              0.1333,
+              0.09584999999999999
+            ],
+            [
+              0.18,
+              0.1333,
+              0.08630000000000004
+            ],
+            [
+              0.19,
+              0.1333,
+              0.07319999999999999
+            ],
+            [
+              0.2,
+              0.2,
+              0.05884999999999996
+            ],
+            [
+              0.21,
+              0.1333,
+              0.04670000000000002
+            ],
+            [
+              0.22,
+              0.1333,
+              0.0393
+            ],
+            [
+              0.23,
+              0.1333,
+              0.03610000000000002
+            ],
+            [
+              0.24,
+              0.1333,
+              0.03444999999999998
+            ],
+            [
+              0.25,
+              0.0667,
+              0.033050000000000024
+            ],
+            [
+              0.26,
+              0.0667,
+              0.03159999999999996
+            ],
+            [
+              0.27,
+              0.0667,
+              0.03015000000000001
+            ],
+            [
+              0.28,
+              0.0667,
+              0.02889999999999998
+            ],
+            [
+              0.29,
+              0.0667,
+              0.027849999999999986
+            ],
+            [
+              0.3,
+              0.0667,
+              0.02695000000000003
+            ],
+            [
+              0.31,
+              0.0667,
+              0.026150000000000007
+            ],
+            [
+              0.32,
+              0.0667,
+              0.025249999999999995
+            ],
+            [
+              0.39,
+              0.0667,
+              0.02240000000000003
+            ]
+          ]
+        }
+      },
+      {
+        "video": "bpbF5fTrpm8",
+        "startDate": "2026-11-23",
+        "endDate": "2026-11-29",
+        "status": "ok",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": [
+            [
+              0.01,
+              1,
+              0.19385000000000002
+            ],
+            [
+              0.02,
+              0.5455,
+              0.10259999999999997
+            ],
+            [
+              0.03,
+              0.3636,
+              0.04710000000000003
+            ],
+            [
+              0.04,
+              0.2727,
+              0.034399999999999986
+            ],
+            [
+              0.05,
+              0.2727,
+              0.032899999999999985
+            ],
+            [
+              0.06,
+              0.1818,
+              0.031700000000000006
+            ],
+            [
+              0.07,
+              0.1818,
+              0.028149999999999953
+            ],
+            [
+              0.08,
+              0.1818,
+              0.022599999999999953
+            ],
+            [
+              0.09,
+              0.1818,
+              0.01899999999999996
+            ],
+            [
+              0.1,
+              0.1818,
+              0.01765
+            ],
+            [
+              0.11,
+              0.1818,
+              0.01695000000000002
+            ],
+            [
+              0.12,
+              0.0909,
+              0.016249999999999987
+            ],
+            [
+              0.13,
+              0.0909,
+              0.016149999999999998
+            ],
+            [
+              0.14,
+              0.0909,
+              0.018299999999999983
+            ]
+          ]
+        }
+      },
+      {
+        "video": "2m74j2tWSL4",
+        "startDate": "2026-11-23",
+        "endDate": "2026-11-29",
+        "status": "empty",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": []
+        }
+      },
+      {
+        "video": "zrW4ZfR-nrE",
+        "startDate": "2026-11-23",
+        "endDate": "2026-11-29",
+        "status": "empty",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": []
+        }
+      },
+      {
+        "video": "ZKnUeNBMj7s",
+        "startDate": "2026-11-23",
+        "endDate": "2026-11-29",
+        "status": "empty",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": []
+        }
+      },
+      {
+        "video": "bTtsaQqUuE4",
+        "startDate": "2026-11-23",
+        "endDate": "2026-11-29",
+        "status": "empty",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": []
+        }
+      },
+      {
+        "video": "BkQYYDqMMrc",
+        "startDate": "2026-11-23",
+        "endDate": "2026-11-29",
+        "status": "empty",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": []
+        }
+      },
+      {
+        "video": "iEZSIz5ikwo",
+        "startDate": "2026-11-23",
+        "endDate": "2026-11-29",
+        "status": "empty",
+        "data": {
+          "columnHeaders": [
+            {
+              "name": "elapsedVideoTimeRatio",
+              "columnType": "DIMENSION",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "audienceWatchRatio",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            },
+            {
+              "name": "relativeRetentionPerformance",
+              "columnType": "METRIC",
+              "dataType": "FLOAT"
+            }
+          ],
+          "rows": []
+        }
+      }
+    ],
+    "notes": [
+      "Bulk reach and end-screen reports are generated asynchronously; pending or unavailable is not zero.",
+      "A new Reporting API job normally supplies only about 30 days of prior history. September cannot be assumed recoverable through a newly created job.",
+      "Retention samples cover the ten most-engaged full-length videos in the final seven requested days. Curves are not averaged across videos or time windows.",
+      "CTR values are preserved exactly as reported. Aggregate CTR must be weighted by impressions, never averaged across rows."
+    ]
+  }
+}

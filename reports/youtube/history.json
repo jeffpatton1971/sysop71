@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-11-30",
-  "generatedAt": "2026-11-30T15:12:40.567Z",
+  "asOf": "2026-12-13",
+  "generatedAt": "2026-12-13T06:05:45.747Z",
   "weekly": [
     {
       "start": "2026-09-01",
@@ -161,12 +161,12 @@
     {
       "start": "2026-11-22",
       "end": "2026-11-28",
-      "complete": false,
+      "complete": true,
       "open": false,
       "metrics": {
-        "views": 265,
-        "engagedViews": 158,
-        "estimatedMinutesWatched": 440,
+        "views": 301,
+        "engagedViews": 182,
+        "estimatedMinutesWatched": 530,
         "subscribersGained": 0,
         "subscribersLost": 0
       }
@@ -174,13 +174,26 @@
     {
       "start": "2026-11-29",
       "end": "2026-12-05",
-      "complete": false,
-      "open": true,
+      "complete": true,
+      "open": false,
       "metrics": {
-        "views": 0,
-        "engagedViews": 0,
-        "estimatedMinutesWatched": 0,
-        "subscribersGained": 0,
+        "views": 339,
+        "engagedViews": 131,
+        "estimatedMinutesWatched": 203,
+        "subscribersGained": 2,
+        "subscribersLost": 0
+      }
+    },
+    {
+      "start": "2026-12-06",
+      "end": "2026-12-12",
+      "complete": false,
+      "open": false,
+      "metrics": {
+        "views": 93,
+        "engagedViews": 49,
+        "estimatedMinutesWatched": 73,
+        "subscribersGained": 1,
         "subscribersLost": 0
       }
     }
@@ -207,6 +220,18 @@
         "engagedViews": 90,
         "estimatedMinutesWatched": 162,
         "subscribersGained": 2,
+        "subscribersLost": 2
+      }
+    },
+    {
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "complete": true,
+      "metrics": {
+        "views": 525,
+        "engagedViews": 301,
+        "estimatedMinutesWatched": 756,
+        "subscribersGained": 1,
         "subscribersLost": 2
       }
     }

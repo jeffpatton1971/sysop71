@@ -3,44 +3,58 @@
   "start": "2026-11-29",
   "end": "2026-12-05",
   "due": "2026-12-06",
-  "generatedAt": "2026-11-30T15:12:40.567Z",
-  "asOf": "2026-11-30",
-  "complete": false,
-  "open": true,
-  "missingDates": [
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05"
-  ],
+  "generatedAt": "2026-12-13T06:05:45.747Z",
+  "asOf": "2026-12-13",
+  "complete": true,
+  "open": false,
+  "missingDates": [],
   "metrics": {
-    "views": 0,
-    "engagedViews": 0,
-    "estimatedMinutesWatched": 0,
-    "subscribersGained": 0,
+    "views": 339,
+    "engagedViews": 131,
+    "estimatedMinutesWatched": 203,
+    "subscribersGained": 2,
     "subscribersLost": 0
   },
-  "formats": {},
+  "formats": {
+    "videoOnDemand": {
+      "views": 334,
+      "engagedViews": 129,
+      "estimatedMinutesWatched": 202,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    "shorts": {
+      "views": 5,
+      "engagedViews": 2,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    "creatorContentTypeUnspecified": {
+      "views": 0,
+      "engagedViews": 0,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    }
+  },
   "previous": {
     "start": "2026-11-22",
     "end": "2026-11-28",
-    "complete": false,
-    "days": 6,
+    "complete": true,
+    "days": 7,
     "metrics": {
-      "views": 265,
-      "engagedViews": 158,
-      "estimatedMinutesWatched": 440,
+      "views": 301,
+      "engagedViews": 182,
+      "estimatedMinutesWatched": 530,
       "subscribersGained": 0,
       "subscribersLost": 0
     },
     "formats": {
       "videoOnDemand": {
-        "views": 264,
-        "engagedViews": 158,
-        "estimatedMinutesWatched": 440,
+        "views": 300,
+        "engagedViews": 182,
+        "estimatedMinutesWatched": 530,
         "subscribersGained": 0,
         "subscribersLost": 0
       },
@@ -53,43 +67,87 @@
       }
     }
   },
-  "daily": [],
+  "daily": [
+    {
+      "day": "2026-11-29",
+      "views": 42,
+      "engagedViews": 9,
+      "estimatedMinutesWatched": 8,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-30",
+      "views": 71,
+      "engagedViews": 46,
+      "estimatedMinutesWatched": 52,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-01",
+      "views": 42,
+      "engagedViews": 14,
+      "estimatedMinutesWatched": 19,
+      "subscribersGained": 2,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-02",
+      "views": 71,
+      "engagedViews": 30,
+      "estimatedMinutesWatched": 56,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-03",
+      "views": 38,
+      "engagedViews": 13,
+      "estimatedMinutesWatched": 23,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-04",
+      "views": 33,
+      "engagedViews": 6,
+      "estimatedMinutesWatched": 4,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-05",
+      "views": 42,
+      "engagedViews": 13,
+      "estimatedMinutesWatched": 41,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    }
+  ],
   "extra": {
     "bulk": [
       {
         "type": "channel_reach_basic_a1",
         "reportTypeId": "channel_reach_basic_a1",
-        "status": "pending",
-        "availableDays": 0,
-        "missingDates": [
-          "2026-11-29",
-          "2026-11-30",
-          "2026-12-01",
-          "2026-12-02",
-          "2026-12-03",
-          "2026-12-04",
-          "2026-12-05"
-        ],
-        "impressions": null,
+        "status": "available",
+        "availableDays": 7,
+        "missingDates": [],
+        "impressions": 11937,
         "clickRate": null,
-        "thumbnailCtrAsReturned": null
+        "thumbnailCtrAsReturned": 0.006701851386445506
       },
       {
         "type": "channel_end_screens_a2",
         "reportTypeId": "channel_end_screens_a1",
-        "status": "pending",
-        "availableDays": 0,
+        "status": "partial",
+        "availableDays": 6,
         "missingDates": [
-          "2026-11-29",
-          "2026-11-30",
-          "2026-12-01",
-          "2026-12-02",
-          "2026-12-03",
-          "2026-12-04",
-          "2026-12-05"
+          "2026-11-29"
         ],
-        "impressions": null,
-        "clickRate": null,
+        "impressions": 15,
+        "clicks": 0,
+        "clickRate": 0,
         "thumbnailCtrAsReturned": null
       }
     ],

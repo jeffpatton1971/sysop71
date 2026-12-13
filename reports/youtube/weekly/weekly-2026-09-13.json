@@ -3,8 +3,8 @@
   "start": "2026-09-13",
   "end": "2026-09-19",
   "due": "2026-09-20",
-  "generatedAt": "2026-11-30T15:12:40.567Z",
-  "asOf": "2026-11-30",
+  "generatedAt": "2026-12-13T06:05:45.747Z",
+  "asOf": "2026-12-13",
   "complete": true,
   "open": false,
   "missingDates": [],
@@ -137,7 +137,7 @@
       {
         "type": "channel_reach_basic_a1",
         "reportTypeId": "channel_reach_basic_a1",
-        "status": "pending",
+        "status": "no-coverage",
         "availableDays": 0,
         "missingDates": [
           "2026-09-13",
@@ -155,7 +155,7 @@
       {
         "type": "channel_end_screens_a2",
         "reportTypeId": "channel_end_screens_a1",
-        "status": "pending",
+        "status": "error",
         "availableDays": 0,
         "missingDates": [
           "2026-09-13",
