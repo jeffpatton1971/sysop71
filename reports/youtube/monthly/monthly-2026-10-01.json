@@ -3,8 +3,8 @@
   "start": "2026-10-01",
   "end": "2026-10-31",
   "due": "2026-11-01",
-  "generatedAt": "2026-11-30T15:12:40.567Z",
-  "asOf": "2026-11-30",
+  "generatedAt": "2026-12-13T06:05:45.747Z",
+  "asOf": "2026-12-13",
   "complete": true,
   "open": false,
   "missingDates": [],
@@ -403,8 +403,8 @@
       {
         "type": "channel_reach_basic_a1",
         "reportTypeId": "channel_reach_basic_a1",
-        "status": "pending",
-        "availableDays": 0,
+        "status": "partial",
+        "availableDays": 1,
         "missingDates": [
           "2026-10-01",
           "2026-10-02",
@@ -435,18 +435,17 @@
           "2026-10-27",
           "2026-10-28",
           "2026-10-29",
-          "2026-10-30",
-          "2026-10-31"
+          "2026-10-30"
         ],
-        "impressions": null,
+        "impressions": 94,
         "clickRate": null,
-        "thumbnailCtrAsReturned": null
+        "thumbnailCtrAsReturned": 0
       },
       {
         "type": "channel_end_screens_a2",
         "reportTypeId": "channel_end_screens_a1",
-        "status": "pending",
-        "availableDays": 0,
+        "status": "partial",
+        "availableDays": 1,
         "missingDates": [
           "2026-10-01",
           "2026-10-02",
@@ -477,10 +476,10 @@
           "2026-10-27",
           "2026-10-28",
           "2026-10-29",
-          "2026-10-30",
-          "2026-10-31"
+          "2026-10-30"
         ],
-        "impressions": null,
+        "impressions": 0,
+        "clicks": 0,
         "clickRate": null,
         "thumbnailCtrAsReturned": null
       }
